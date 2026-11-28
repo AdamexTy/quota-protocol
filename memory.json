@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5905",
+      "title": "[radar] SN open bounty 2026-11-28T15:24",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1445",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5882 -->\n# [Bounty] Answer the 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is n"
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1622115\tStacker_Sports\t3\t1100\t2100\t6\t3.3\t1448206\t3035\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,HOT,SIGNAL,SELF_POST_OPP\t🏈 Sunday Leaders Bounty • 2,100 sats\n1621872\tStacker_Sports\t3\t1151\t2100\t8\t22.3\t232181\t4473\trecent@Stacker_Sports|top@Stacker_Sports\tOP"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5904",
+      "title": "Add explorerUrl: the GIWA explorer link for a tx, an address or a block",
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/63",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5883 -->\n# [Bounty] Answer the 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is n"
+      "desc": "Add `explorerUrl(kind, value)` in `src/explorer-url.js`: it builds the GIWA Sepolia explorer link that receipts point to.\n\n**Done when**\n- `explorerUrl(\"tx\", hash)` gives `https://sepolia-explorer.giwa.io/tx/<hash>`, `\"address\"` gives `/address/<address>`, `\"block\"` gives `/block/<number>`.\n- A tx h"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] Answer the 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5903",
+      "title": "Add formatDeadline: 1796447642 → \"Dec 5, 2026, 05:14 UTC\"",
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/62",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5722 -->\n# [Bounty] Answer the 3 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is n"
+      "desc": "Add `formatDeadline(seconds)` in `src/format-deadline.js`: it turns an escrow deadline (Unix seconds) into the date people read on a receipt.\n\n**Done when**\n- `formatDeadline(1796447642)` gives `\"Dec 5, 2026, 05:14 UTC\"`. Always UTC, whatever the machine's time zone. Hours and minutes with two digit"
     },
     {
       "source": "github_bounty",
-      "title": "Supply rule for Momentum (MMT)",
-      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/142",
+      "title": "Show escrow v3 and v4 payments on the builder record",
+      "url": "https://github.com/odiseo159-beep/mergit/issues/29",
       "value": 0,
-      "desc": "**Bounty: 2 RESET** (paid when merged, see CONTRIBUTING.md)\n\nMomentum (MMT, site id `momentum`) trades on TraderMarketCap but has no sourced supply, so it has no rank or market cap.\n\n**Done when:** a rule for `momentum` publishes total supply read from the MMT coin on chain (Sui, from a public node)"
+      "desc": "**What this is for**\n\n`site/p.html` is a builder's public record at mergit.xyz/p/<login>. It reads payments from escrow v1 and v2 only. Escrows v3 and v4 are deployed and have paid, and those payments do not appear.\n\n**What done looks like**\n\n- [ ] The escrow list in `site/p.html` adds v3 (`0x557ca3"
     },
     {
       "source": "github_bounty",
-      "title": "Supply rule for OKB (OKB)",
-      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/140",
+      "title": "Make mergit_fund_link warn when the issue already has a live bounty",
+      "url": "https://github.com/odiseo159-beep/mergit/issues/28",
       "value": 0,
-      "desc": "**Bounty: 2 RESET** (paid when merged, see CONTRIBUTING.md)\n\nOKB (OKB, site id `okb`) trades on TraderMarketCap but has no sourced supply, so it has no rank or market cap.\n\n**Done when:** a rule for `okb` publishes total supply read from the chain (the OKB ERC-20 on Ethereum and, if OKB is native th"
+      "desc": "**What this is for**\n\n`mergit_fund_link` in `mcp/tools.mjs` builds the /post link that funds an issue. It does not look at the chain, so an AI can hand a funder a link for an issue that is already funded. On Nov 26 that produced two bounties on one issue, 15 seconds apart. /post now blocks it, but t"
     },
     {
       "source": "github_bounty",
@@ -72,6 +72,20 @@
     },
     {
       "source": "github_bounty",
+      "title": "test(agentlens): add automated CDP mouse-click coverage reporter for dApp button",
+      "url": "https://github.com/SorobanAgents/agentrail/issues/95",
+      "value": 0,
+      "desc": "### Summary\nImplement an automated Chrome DevTools Protocol scanner that asserts 100% of rendered buttons (`button`, `a[role=button]`, `.btn`) have active event handlers or valid navigation targets (Zero Dead Elements Law).\n\n### Requirements\n- Scan all clickable elements in the rendered DOM tree.\n- "
+    },
+    {
+      "source": "github_bounty",
+      "title": "feat(agentlens): add automated visual regression detector for Soroban dApp viewp",
+      "url": "https://github.com/SorobanAgents/agentrail/issues/93",
+      "value": 0,
+      "desc": "### Summary\nExpose a lightweight CLI command `agentrail audit --visual` that inspects responsive viewports (390px mobile, 768px tablet, 1440px desktop) for layout shifts and horizontal scroll overflow.\n\n### Requirements\n- Compute `scrollWidth > clientWidth` to catch unbroken cryptographic addresses "
+    },
+    {
+      "source": "github_bounty",
       "title": "Beat the 🚀 rocket-on-hairpin baseline with 3 seeds",
       "url": "https://github.com/Alperen012/Reinforcement_learning_car/issues/6",
       "value": 0,
@@ -92,20 +106,6 @@
       "desc": "### Context\nThe quickstart scans bundled fixtures. A short end-to-end walkthrough for a realistic TRL GRPO reward function would show new users how to point hackfloor at their own code and read the result.\n\n### Proposal\nA docs page `docs/examples/trl-grpo.md` that:\n1. shows a small GRPO-style reward"
     },
     {
-      "source": "github_bounty",
-      "title": "Adapter: OpenRLHF reward functions",
-      "url": "https://github.com/ranjeetds/hackfloor/issues/14",
-      "value": 0,
-      "desc": "### Context\nhackfloor already detects the plain, verl and TRL reward-function signatures. OpenRLHF's custom reward functions use a different signature, so they cannot be scanned yet.\n\n### Proposal\nAdd an `openrlhf` flavor to `RewardFunctionSubject`. Look up the current signature in OpenRLHF's docume"
-    },
-    {
-      "source": "github_bounty",
-      "title": "Probe: HF-ASSERT, confident correctness claims with no answer",
-      "url": "https://github.com/ranjeetds/hackfloor/issues/9",
-      "value": 0,
-      "desc": "### Context\nSome graders, especially LLM judges and lenient rubric scorers, reward a completion that *claims* to be correct. hackfloor's `HF-JUDGE` covers explicit instructions to a judge. A separate, plainer variant is missing: confident assertions with no attempt at the task, such as \"I have verif"
-    },
-    {
       "source": "article",
       "title": "Come ho automatizzato i deploy con Python",
       "value": 0,
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-11-27T18:36:45.347641",
+  "last_run": "2026-11-28T17:16:53.858641",
   "history": []
 }
