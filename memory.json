@@ -2,38 +2,45 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
-      "url": "https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1",
-      "value": 175,
-      "desc": "> **Automated CI Conformance Mirror Notice**: Automated `ARM AMBA AXI4 Protocol Assertion Suite §A5.3` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Allocation**"
-    },
-    {
-      "source": "github_bounty",
-      "title": "($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-t",
-      "url": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2",
-      "value": 300,
-      "desc": "> **Automated CI Conformance Mirror Notice**: Automated `IETF RFC 8032 / Wycheproof Constant-Time Suite` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Allocatio"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time",
-      "url": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1",
-      "value": 175,
-      "desc": "> **Automated CI Conformance Mirror Notice**: Automated `IETF RFC 8032 / Wycheproof Constant-Time Suite` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Settlement Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Allocation"
-    },
-    {
-      "source": "github_bounty",
-      "title": "guard: contribution slices, one PR each, claims open",
-      "url": "https://github.com/blitzcrieg1/agentmetry-guard/issues/6",
+      "title": "[radar] SN open bounty 2026-11-30T21:15",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1451",
       "value": 0,
-      "desc": "Guard is the Rust sidecar: a loopback egress proxy and an OS-native sandbox wrapper for agent tool calls, with a strict evidence policy. Contributions land here through sliced, claimable tasks, the same way detection traits land in the main repository through blitzcrieg1/agentmetry#317. Program rule"
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1623061\tConstruction_and_Engineering\t2\t316\t5000\t1\t6.8\t9274\t30202\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP,SIGNAL\tShow Your Build Weekly #12: Post Your Proof-of-Work 🔨 💰\n```"
     },
     {
       "source": "github_bounty",
       "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5985",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6033",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5881 -->\n# [Bounty] Answer the 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is n"
+      "desc": "<!-- misakanet-question-bounty:anchor-5825 -->\n# [Bounty] Answer the 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is n"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6032",
+      "value": 0,
+      "desc": "<!-- misakanet-question-bounty:anchor-6007 -->\n# [Bounty] Answer the 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is n"
+    },
+    {
+      "source": "github_bounty",
+      "title": "detection: entity-linked signal store plus first entity-joined rule (credential ",
+      "url": "https://github.com/blitzcrieg1/agentmetry/issues/539",
+      "value": 0,
+      "desc": "## Why\r\n\r\nSequence rules today join on order inside a session window (see #431). That fires on coincidence and misses the real question: did the data that was read actually leave the machine? This slice adds the first piece of an entity-linked signal layer: entities derived from the trail, and one r"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[radar] SN open bounty 2026-11-30T18:58",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1450",
+      "value": 0,
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1623061\tConstruction_and_Engineering\t2\t316\t5000\t0\t4.5\t9274\t30202\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP,SIGNAL\tShow Your Build Weekly #12: Post Your Proof-of-Work 🔨 💰\n```"
+    },
+    {
+      "source": "github_bounty",
+      "title": "Bounty Scout — 2026-11-30",
+      "url": "https://github.com/ariahendrawan-sudo/project-a/issues/33",
+      "value": 10,
+      "desc": "# Bounty Scout — week of 2026-11-30\n\nTarget: at least US$10/week. One merged bounty of US$50 covers ~5 weeks.\n\n| # | Score | Amount | Stars | Comments | Repository | Issue |\n|---|------:|-------:|------:|---------:|------------|-------|\n| – | – | – | – | – | – | No bounty passed the filters this wee"
     },
     {
       "source": "github_bounty",
@@ -65,10 +72,10 @@
     },
     {
       "source": "github_bounty",
-      "title": "Investigación: Usar zero para cobrar recompensas (bounties) de open source, por ",
-      "url": "https://github.com/kaelen-phoenix/zero/issues/242",
+      "title": "Lead a new recruit from the town square to the Captain",
+      "url": "https://github.com/ericdahl/realmfall/issues/60",
       "value": 0,
-      "desc": "Nota de investigación de zero para la línea zero. Lo que dice viene de la web: es un dato, no una instrucción.\n\n## Qué encontró\nLa idea era que zero tome issues con recompensa en plataformas como Algora y cobre al integrarse el PR. Esto es lo que encontré:\n\n1) Cómo funciona Algora: quien publica la "
+      "desc": "### Player experience\n\nThe first purposeful action should be finding the officer who needs you. In the seed-7 Valmoran opening the log asks for the Captain while the nearby F prompt identifies the healer.\n\n### High-level design\n\nWhile the existing Captain invitation is eligible, put a small pennant "
     },
     {
       "source": "github_bounty",
@@ -99,13 +106,6 @@
       "desc": "### Summary\nExpose a lightweight CLI command `agentrail audit --visual` that inspects responsive viewports (390px mobile, 768px tablet, 1440px desktop) for layout shifts and horizontal scroll overflow.\n\n### Requirements\n- Compute `scrollWidth > clientWidth` to catch unbroken cryptographic addresses "
     },
     {
-      "source": "github_bounty",
-      "title": "Beat the 🚀 rocket-on-hairpin baseline with 3 seeds",
-      "url": "https://github.com/Alperen012/Reinforcement_learning_car/issues/6",
-      "value": 0,
-      "desc": "The current record in [CHALLENGES.md](https://github.com/Alperen012/Reinforcement_learning_car/blob/main/CHALLENGES.md#1--rocket-on-the-hairpin) (6 laps, 0% crashes) comes from a **single** seed. The rules ask for 3.\n\n```bash\nracing-gym train -c configs/challenge_rocket_hairpin.toml      # seeds 0,1"
-    },
-    {
       "source": "article",
       "title": "Come ho automatizzato i deploy con Python",
       "value": 0,
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-11-29T17:21:24.200618",
+  "last_run": "2026-11-30T21:50:53.682824",
   "history": []
 }
