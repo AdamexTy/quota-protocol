@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6115",
+      "title": "Evaluate a crash-game strategy with reproducible zero-stake testing",
+      "url": "https://github.com/ejspeed-cmd/crash-bot/issues/2",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5289 -->\n# [Bounty] Answer the 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is n"
+      "desc": "## Summary\nInvestigate and implement a new crash-game strategy, if testing supports it, with the goal of improving expected returns while controlling losses. Do not claim or imply that any strategy can guarantee high yield or low loss; crash-game outcomes are uncertain and strategies may lose money."
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6114",
+      "title": "[BOUNTY] Suggestion #1345",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5775 -->\n# [Bounty] Answer the 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is n"
+      "desc": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nMake gibtonite not completely... gib mining borgs. Not only does this delete all the ore you got on you (which can be a lot), but also disables your GPS, essentially round removing you unless someone just so happens to stumble across you"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] Answer the 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6113",
+      "title": "[Bounty: 5 Credits] GitHub Action: Add `mode: claim-status` with Step Summary & ",
+      "url": "https://github.com/fitzss/valun-open/issues/27",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5719 -->\n# [Bounty] Answer the 3 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is n"
+      "desc": "## Bounty: `5 Credits` (`gitbills-counter` Standing Counter)\n\n### Goal\nExtend the reusable Valun GitHub Action (`action.yml` + `scripts/gh_action_runner.py`) with a new **`mode: claim-status`** wrapping `Client.claim_status` / `valun gh claim-status` so contributors and CI workflows can inspect live"
     },
     {
       "source": "github_bounty",
-      "title": "[Security] Prover/verifier service leakage checklist + contribution call",
-      "url": "https://github.com/coreguard-global/CoreGuard/issues/192",
+      "title": "Bounty Bill (Drop 2 #6 · 5 Credits): Read-only zero-network valun_audit_patch MC",
+      "url": "https://github.com/fitzss/valun-open/issues/20",
       "value": 0,
-      "desc": "## The uncomfortable truth about \"private\" systems\n\nMost privacy incidents do not break the cryptography. They leak through the plumbing: an amount printed in a log line, a counterparty echoed in an error message, a metric label built from a value, a timing difference that reveals a band, a proof en"
+      "desc": "### Drop 2 Bounty Bill #6 — `5 Credits` (`MCP Server · Python + JavaScript Parity`)\n\nAutonomous coding agents connected via MCP (`uvx valun mcp` or `@fitzdoud/valun`) should be able to pre-check their own unified diffs before opening a pull request or spending Credits at a Standing Counter.\n\n#### Sc"
     },
     {
       "source": "github_bounty",
-      "title": "[BOUNTY] Suggestion #1341",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1440",
+      "title": "Bounty Bill (Drop 2 #4 · 3 Credits): Offline --diff-file mode for npx @fitzdoud/",
+      "url": "https://github.com/fitzss/valun-open/issues/18",
       "value": 0,
-      "desc": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nDuring the hypothermia server event, if a player fell into a bottomless pit, they would automatically grab onto the ledge and need saving by another nearby player. I think we should port this feature to the normal server.\n\nMy reasoning i"
+      "desc": "### Drop 2 Bounty Bill #4 — `3 Credits` (`Node.js / npx CLI` · Zero Python Needed)\n\nIn `v0.8.28`, Python's `valun gh audit-pr` supports `--diff-file FILE` (`-` for standard input) to audit unified diffs 100% offline via `run_patch_audit`, whereas JavaScript's `js/src/cli.js` (`npx @fitzdoud/valun@0."
     },
     {
       "source": "github_bounty",
@@ -72,38 +72,38 @@
     },
     {
       "source": "github_bounty",
-      "title": "[good first issue, hacktoberfest] ⛩️ Add new Japanese Proverb 758 (good-first-is",
-      "url": "https://github.com/lingdojo/kana-dojo/issues/34917",
+      "title": "[Good First Issue] Expand papers_roadmap.json with 2025–2026 RLVR, Agentic, and ",
+      "url": "https://github.com/XingXingYuoos/sanqixian-llm-atlas/issues/4",
       "value": 0,
-      "desc": "## 🟢 Good First Issue: Add Japanese Proverb #75 — Beginner-Friendly Open Source Contribution\n\n![Time: <1 minute](https://img.shields.io/badge/Time-<1_minute-brightgreen) ![Difficulty: Beginner](https://img.shields.io/badge/Difficulty-Beginner-blue) ![No Code Required](https://img.shields.io/badge/No"
+      "desc": "## Background\n`data/papers_roadmap.json` currently curates 24 foundational LLM papers (2017–2025) with prerequisites, TL;DRs, and engineering relevance, rendered in `data/glossary_and_formulas.md`.\n\n## Task\nPropose and add 2–5 high-impact 2025–2026 papers (with valid arXiv/official URLs) covering:\n-"
     },
     {
       "source": "github_bounty",
-      "title": "docs(arch): add incident lifecycle state transition table to docs/ARCHITECTURE.m",
-      "url": "https://github.com/TheVicky1/Safai_OS/issues/55",
+      "title": "[PHASE 1]: Author contributor troubleshooting guide for Freighter, Friendbot, an",
+      "url": "https://github.com/bamiebot-maker/kpay/issues/50",
       "value": 0,
-      "desc": "### Target File\n`docs/ARCHITECTURE.md`\n\n### Difficulty\nBeginner (Quick Win - ~15 minutes)\n\n### Keywords & Topics\n`State Machine`, `Architecture`, `Civic Tech`, `Workflow`, `Verification`, `Municipal Operations`\n\n### Description\nSafaiOS orchestrates waste incidents from initial citizen report through"
+      "desc": "### Task Overview\nDocument common local setup pitfalls (Friendbot rate limits, Windows `ed25519-dalek` Cargo lock, Freighter Testnet toggle) to reduce onboarding friction for new contributors.\n\n### Contributor Level\n- **Good First Issue**\n\n### Relevant Files\n- CONTRIBUTING.md, docs/\n\n### Acceptance "
     },
     {
       "source": "github_bounty",
-      "title": "Lead a new recruit from the town square to the Captain",
-      "url": "https://github.com/ericdahl/realmfall/issues/60",
+      "title": "[PHASE 1]: Add GitHub Actions CI badges to README and create Pull Request templa",
+      "url": "https://github.com/bamiebot-maker/kpay/issues/49",
       "value": 0,
-      "desc": "### Player experience\n\nThe first purposeful action should be finding the officer who needs you. In the seed-7 Valmoran opening the log asks for the Captain while the nearby F prompt identifies the healer.\n\n### High-level design\n\nWhile the existing Captain invitation is eligible, put a small pennant "
+      "desc": "### Task Overview\nAdd a standardized Pull Request checklist template and live CI/Testnet badges in `README.md` for Drips Wave contributors.\n\n### Contributor Level\n- **Good First Issue**\n\n### Relevant Files\n- README.md, .github/PULL_REQUEST_TEMPLATE.md\n\n### Acceptance Criteria\n- [ ] Create `.github/P"
     },
     {
       "source": "github_bounty",
-      "title": "[WAVE]: docs: add comprehensive API reference for split math & currency helpers",
-      "url": "https://github.com/bamiebot-maker/ipin/issues/1",
+      "title": "[PHASE 1]: Add Supertest API integration test suite for Express backend routes",
+      "url": "https://github.com/bamiebot-maker/kpay/issues/47",
       "value": 0,
-      "desc": "### Task Summary\nAdd comprehensive markdown documentation and TypeScript docstrings for our zero-drift mathematical splitting engine in \\src/utils/splitMath.ts\\. This engine ensures zero penny drift across multi-currency splits (USD, EUR, GBP, JPY, NGN).\n\n### Estimated Complexity\nTrivial (Quick fix "
+      "desc": "### Task Overview\nReplace manual HTTP test assertions with a comprehensive `supertest` suite verifying status codes, 400 validation errors, 404 lookups, and Swarm confidence metrics.\n\n### Contributor Level\n- **Good First Issue**\n\n### Relevant Files\n- backend/index.js, backend/routes/intents.js, back"
     },
     {
       "source": "github_bounty",
-      "title": "[WAVE]: Playwright E2E test suite for mobile conversion and desktop drawer",
-      "url": "https://github.com/bamiebot-maker/kpay/issues/3",
+      "title": "[PHASE 1]: Unified CopyButton component with feedback state across addresses and",
+      "url": "https://github.com/bamiebot-maker/kpay/issues/44",
       "value": 0,
-      "desc": "### 📌 Task Overview\nAdd end-to-end tests using Playwright covering both the Paxful-modeled mobile view (numeric keypad, asset swap sheet, bottom dock) and Cryptfy desktop layout (portfolio curve, top assets, swap drawer).\n\n### 🎯 Contributor Level\nIntermediate (Testing & QA)\n\n### ✅ Acceptance Criteri"
+      "desc": "### Task Overview\nExtract duplicated clipboard copy handlers into a shared `CopyButton.jsx` component and apply it consistently to addresses, tx hashes, and the Soroban contract ID.\n\n### Contributor Level\n- **Good First Issue**\n\n### Relevant Files\n- frontend/src/screens/Profile.jsx, frontend/src/com"
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-02T06:24:53.512808",
+  "last_run": "2026-12-03T10:52:25.021327",
   "history": []
 }
