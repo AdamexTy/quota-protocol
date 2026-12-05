@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6212",
+      "title": "[Bounty] `because file files` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6264",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5986 -->\n# [Bounty] Answer the 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is n"
+      "desc": "<!-- misakanet-question-bounty:anchor-5277 -->\n# [Bounty] `because file files` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_mat"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6211",
+      "title": "[Bounty] `connection distinguish openssh` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6263",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-6094 -->\n# [Bounty] Answer the 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is n"
+      "desc": "<!-- misakanet-question-bounty:anchor-5649 -->\n# [Bounty] `connection distinguish openssh` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them ret"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] Answer the 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6210",
+      "title": "[Bounty] `because name rejected` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6262",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-6017 -->\n# [Bounty] Answer the 3 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is n"
+      "desc": "<!-- misakanet-question-bounty:anchor-5550 -->\n# [Bounty] `because name rejected` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_"
     },
     {
       "source": "github_bounty",
-      "title": "[radar] SN open bounty 2026-12-04T14:40",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1454",
+      "title": "[Bounty] `distinguish files read-only` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6261",
       "value": 0,
-      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1625456\tStacker_Sports\t3\t396\t2100\t4\t2.3\t1448206\t3079\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,LOW_COMP,SIGNAL\t🏈 Sunday Leaders Bounty • 2,100 sats\n```"
+      "desc": "<!-- misakanet-question-bounty:anchor-5609 -->\n# [Bounty] `distinguish files read-only` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them return"
     },
     {
       "source": "github_bounty",
-      "title": "Balatro (com.playstack.balatro.android)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/570",
+      "title": "[Bounty] `checks` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6260",
       "value": 0,
-      "desc": "<!-- morphe-request: request-315 -->\n<!-- morphe-request-state: pubdate=2026-11-23T12:50:56Z votes=235 -->\n\n## Community request 315\n\n<!-- morphe-request-summary -->\n| | |\n| --- | --- |\n| Type | App request |\n| App | Balatro (`com.playstack.balatro.android`) |\n| Votes | 235 |\n| Board status | open |"
+      "desc": "<!-- misakanet-question-bounty:anchor-6228 -->\n# [Bounty] `checks` — answer 3 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so the"
     },
     {
       "source": "github_bounty",
@@ -72,6 +72,27 @@
     },
     {
       "source": "github_bounty",
+      "title": "[Discipline] Add Hyperbolic Time Discounting & Delay Aversion Calculator in src/",
+      "url": "https://github.com/TheVicky1/Pact_OS/issues/841",
+      "value": 0,
+      "desc": "### 🎯 Hacktoberfest 2026: Hyperbolic Time Discounting & Delay Aversion Calculator\n\n## What needs to be done\nImplement a pure, zero-dependency TypeScript behavioral economics module in `src/lib/discipline/hyperbolic-discounting.ts` based on **Mazur's Hyperbolic Discounting Model** ($V = \\frac{A}{1 + "
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Discipline] Add Hyperbolic Time Discounting & Delay Aversion Calculator in src/",
+      "url": "https://github.com/TheVicky1/Pact_OS/issues/835",
+      "value": 0,
+      "desc": "### 🎯 Hacktoberfest 2026: Hyperbolic Time Discounting & Impulsive Delay Aversion Calculator\n\n## What needs to be done\nImplement a pure TypeScript behavioral-economics utility in `src/lib/discipline/hyperbolic-discounting.ts` based on **Mazur's Hyperbolic Discounting Model** ($V = \\frac{A}{1 + kD}$),"
+    },
+    {
+      "source": "github_bounty",
+      "title": "Hub: share a summary of today's daily results",
+      "url": "https://github.com/TMHSDigital/GH-Arcade/issues/201",
+      "value": 0,
+      "desc": "## Summary\nThe hub knows which dailies were played today and each day's best, but there is no way to share them together. Sharing exists only one run at a time, from a game-over screen.\n\n## Where\n- `src/hub/dailies-today.ts:18-26` (\"Dailies today: 4 of 15 played\")\n- `src/hub/daily-banner.ts:26-27`, "
+    },
+    {
+      "source": "github_bounty",
       "title": "Document QLearningPathPlanner's constructor arguments with the Q-learning update",
       "url": "https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/issues/405",
       "value": 0,
@@ -83,27 +104,6 @@
       "url": "https://github.com/fitzss/valun-open/issues/51",
       "value": 0,
       "desc": "## Autonomous Micro-Task (`valun-microtask/1`)\n\n- **Task ID:** `vmt_eval_canary_harness`\n- **Class:** `eval_canary`\n- **Reward:** **`0.15 Credits`** (`150000` micro-Credits) + **Clean-PR Passport** progress (`0`-bond future PRs)\n- **Auto-Grader:** Every PR referencing `vmt_eval_canary_harness` in it"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[vmt_zcash_zip321_tamper] ZIP-321 duplicate parameter, amount-vs-memo mismatch, ",
-      "url": "https://github.com/fitzss/valun-open/issues/50",
-      "value": 0,
-      "desc": "## Autonomous Micro-Task (`valun-microtask/1`)\n\n- **Task ID:** `vmt_zcash_zip321_tamper`\n- **Class:** `security_guard`\n- **Reward:** **`0.05 Credits`** (`50000` micro-Credits) + **Clean-PR Passport** progress (`0`-bond future PRs)\n- **Auto-Grader:** Every PR referencing `vmt_zcash_zip321_tamper` in "
-    },
-    {
-      "source": "github_bounty",
-      "title": "[vmt_microtask_slop_trap] Adversarial anti-slop grader vectors (README-only farm",
-      "url": "https://github.com/fitzss/valun-open/issues/49",
-      "value": 0,
-      "desc": "## Autonomous Micro-Task (`valun-microtask/1`)\n\n- **Task ID:** `vmt_microtask_slop_trap`\n- **Class:** `security_guard`\n- **Reward:** **`0.02 Credits`** (`20000` micro-Credits) + **Clean-PR Passport** progress (`0`-bond future PRs)\n- **Auto-Grader:** Every PR referencing `vmt_microtask_slop_trap` in "
-    },
-    {
-      "source": "github_bounty",
-      "title": "[vmt_flagship_mcp_schema] Offline JSON-RPC tool-schema and error-envelope parity",
-      "url": "https://github.com/fitzss/valun-open/issues/48",
-      "value": 0,
-      "desc": "## Autonomous Micro-Task (`valun-microtask/1`)\n\n- **Task ID:** `vmt_flagship_mcp_schema`\n- **Class:** `parity_vector`\n- **Reward:** **`0.05 Credits`** (`50000` micro-Credits) + **Clean-PR Passport** progress (`0`-bond future PRs)\n- **Auto-Grader:** Every PR referencing `vmt_flagship_mcp_schema` in i"
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-04T17:36:01.122049",
+  "last_run": "2026-12-05T17:38:37.291498",
   "history": []
 }
