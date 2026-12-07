@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[radar] SN open bounty 2026-12-06T16:59",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1457",
+      "title": "[radar] SN open bounty 2026-12-07T21:44",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1461",
       "value": 0,
-      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1626669\tStacker_Stocks\t2\t157\t5000\t7\t5.1\t9274\t30413\ttop@Stacker_Stocks\tOPEN_BOUNTY,SIGNAL\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #22 Win up to 20k Sats! 💰\n```"
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1627203\tConstruction_and_Engineering\t2\t66\t5000\t0\t7.2\t9274\t30444\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP\tShow Your Build Weekly #13: Post Your Proof-of-Work 🔨 ⚡️\n```"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `existing migration preflight` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6369",
+      "title": "[Bounty] `dry files rsync run` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6447",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-6234 -->\n# [Bounty] `existing migration preflight` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them retur"
+      "desc": "<!-- misakanet-question-bounty:anchor-6229 -->\n# [Bounty] `dry files rsync run` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_ma"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `directory mount verify` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6367",
+      "title": "[Bounty] `hard media migration` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6446",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-6282 -->\n# [Bounty] `directory mount verify` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no"
+      "desc": "<!-- misakanet-question-bounty:anchor-6242 -->\n# [Bounty] `hard media migration` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_m"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `bind lxc media unprivileged` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6368",
+      "title": "[Bounty] `cli pattern there` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6445",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-6274 -->\n# [Bounty] `bind lxc media unprivileged` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them return"
+      "desc": "<!-- misakanet-question-bounty:anchor-5820 -->\n# [Bounty] `cli pattern there` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_matc"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `api distinguish qbittorrent web` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6366",
+      "title": "[Bounty] `failure report validation` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6444",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-6303 -->\n# [Bounty] `api distinguish qbittorrent web` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them re"
+      "desc": "<!-- misakanet-question-bounty:anchor-5725 -->\n# [Bounty] `failure report validation` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns "
     },
     {
       "source": "github_bounty",
@@ -72,17 +72,31 @@
     },
     {
       "source": "github_bounty",
-      "title": "[Discipline] Add Hyperbolic Time Discounting & Delay Aversion Calculator in src/",
-      "url": "https://github.com/TheVicky1/Pact_OS/issues/841",
+      "title": "Check that terms used in the tutorial and RL guide are in the glossary",
+      "url": "https://github.com/VirusHacks/parkinson-disease/issues/317",
       "value": 0,
-      "desc": "### 🎯 Hacktoberfest 2026: Hyperbolic Time Discounting & Delay Aversion Calculator\n\n## What needs to be done\nImplement a pure, zero-dependency TypeScript behavioral economics module in `src/lib/discipline/hyperbolic-discounting.ts` based on **Mazur's Hyperbolic Discounting Model** ($V = \\frac{A}{1 + "
+      "desc": "`docs/GLOSSARY.md` was written before `docs/TUTORIAL.md`, `docs/RL.md` and `docs/EXTENDING.md`. Those guides use terms a newcomer from either side may not know, such as ARV, beta band, entrainment, pulse width, grader score versus reward, oracle, seed and episode length.\n\n**What to do:**\n- go throug"
     },
     {
       "source": "github_bounty",
-      "title": "[Discipline] Add Hyperbolic Time Discounting & Delay Aversion Calculator in src/",
-      "url": "https://github.com/TheVicky1/Pact_OS/issues/835",
+      "title": "Add a text render mode to the Gymnasium environment",
+      "url": "https://github.com/VirusHacks/parkinson-disease/issues/314",
       "value": 0,
-      "desc": "### 🎯 Hacktoberfest 2026: Hyperbolic Time Discounting & Impulsive Delay Aversion Calculator\n\n## What needs to be done\nImplement a pure TypeScript behavioral-economics utility in `src/lib/discipline/hyperbolic-discounting.ts` based on **Mazur's Hyperbolic Discounting Model** ($V = \\frac{A}{1 + kD}$),"
+      "desc": "`MotorAssistGymEnv` declares `render_modes: []`. When debugging a policy you can't print the state with `env.render()`, which most Gymnasium users expect.\n\n**What to do:** support `render_mode=\"ansi\"` in `parkinsons_Motor/gym_env.py`:\n- `render()` returns a one-line string with the step, the action "
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Habits] Add Habit Loop Trigger-Action-Reward Graph Validator in src/lib/habits/",
+      "url": "https://github.com/TheVicky1/Pact_OS/issues/871",
+      "value": 0,
+      "desc": "### 🎯 Hacktoberfest 2026: Habit Loop Trigger-Action-Reward Graph Validator\n\n## What needs to be done\nImplement a pure TypeScript habit-chain validator in `src/lib/habits/cue-routine-reward.ts` that validates habit-stacking graphs (Cue $\\to$ Routine $\\to$ Reward) for orphan nodes, missing cues, and c"
+    },
+    {
+      "source": "github_bounty",
+      "title": "Challenges: add a \"gentlest-trajectory\" challenge (lowest peak acceleration with",
+      "url": "https://github.com/autonomics-labs/arm-planning-is-not-magic/issues/70",
+      "value": 0,
+      "desc": "## Context\n`python -m exercises challenge` scores three challenges against \"par\" (`exercises/challenges.py`, CLI in `exercises/__main__.py`). They all reward being **fast or cheap**. Chapter 10 makes the opposite point: a motion that uses the full acceleration limit is hard on the hardware and on th"
     },
     {
       "source": "github_bounty",
@@ -90,20 +104,6 @@
       "url": "https://github.com/TMHSDigital/GH-Arcade/issues/201",
       "value": 0,
       "desc": "## Summary\nThe hub knows which dailies were played today and each day's best, but there is no way to share them together. Sharing exists only one run at a time, from a game-over screen.\n\n## Where\n- `src/hub/dailies-today.ts:18-26` (\"Dailies today: 4 of 15 played\")\n- `src/hub/daily-banner.ts:26-27`, "
-    },
-    {
-      "source": "github_bounty",
-      "title": "[vmt_eval_canary_harness] Cross-runtime deterministic golden vector fixture for ",
-      "url": "https://github.com/fitzss/valun-open/issues/51",
-      "value": 0,
-      "desc": "## Autonomous Micro-Task (`valun-microtask/1`)\n\n- **Task ID:** `vmt_eval_canary_harness`\n- **Class:** `eval_canary`\n- **Reward:** **`0.15 Credits`** (`150000` micro-Credits) + **Clean-PR Passport** progress (`0`-bond future PRs)\n- **Auto-Grader:** Every PR referencing `vmt_eval_canary_harness` in it"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[vmt_zcash_zip321_tamper] ZIP-321 duplicate parameter, amount-vs-memo mismatch, ",
-      "url": "https://github.com/fitzss/valun-open/issues/50",
-      "value": 0,
-      "desc": "## Autonomous Micro-Task (`valun-microtask/1`)\n\n- **Task ID:** `vmt_zcash_zip321_tamper`\n- **Class:** `security_guard`\n- **Reward:** **`0.05 Credits`** (`50000` micro-Credits) + **Clean-PR Passport** progress (`0`-bond future PRs)\n- **Auto-Grader:** Every PR referencing `vmt_zcash_zip321_tamper` in "
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-06T17:35:32.124516",
+  "last_run": "2026-12-07T22:21:01.435656",
   "history": []
 }
