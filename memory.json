@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[radar] SN open bounty 2026-12-07T21:44",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1461",
+      "title": "[Bounty] `against export files verified` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6515",
       "value": 0,
-      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1627203\tConstruction_and_Engineering\t2\t66\t5000\t0\t7.2\t9274\t30444\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP\tShow Your Build Weekly #13: Post Your Proof-of-Work 🔨 ⚡️\n```"
+      "desc": "<!-- misakanet-question-bounty:anchor-5502 -->\n# [Bounty] `against export files verified` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them retu"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `dry files rsync run` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6447",
+      "title": "[Bounty] `container independently verified` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6514",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-6229 -->\n# [Bounty] `dry files rsync run` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_ma"
+      "desc": "<!-- misakanet-question-bounty:anchor-5724 -->\n# [Bounty] `container independently verified` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them r"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `hard media migration` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6446",
+      "title": "[Bounty] `rescanseries sonarr verify` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6513",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-6242 -->\n# [Bounty] `hard media migration` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_m"
+      "desc": "<!-- misakanet-question-bounty:anchor-6330 -->\n# [Bounty] `rescanseries sonarr verify` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `cli pattern there` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6445",
+      "title": "[Bounty] `current incomplete torrent` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6512",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5820 -->\n# [Bounty] `cli pattern there` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_matc"
+      "desc": "<!-- misakanet-question-bounty:anchor-6307 -->\n# [Bounty] `current incomplete torrent` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `failure report validation` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6444",
+      "title": "[Bounty] `checks container filesystem` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6511",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5725 -->\n# [Bounty] `failure report validation` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns "
+      "desc": "<!-- misakanet-question-bounty:anchor-5604 -->\n# [Bounty] `checks container filesystem` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them return"
     },
     {
       "source": "github_bounty",
@@ -72,38 +72,38 @@
     },
     {
       "source": "github_bounty",
-      "title": "Check that terms used in the tutorial and RL guide are in the glossary",
-      "url": "https://github.com/VirusHacks/parkinson-disease/issues/317",
+      "title": "Docs: Add `docs/GLOSSARY.md` defining RL and project-management terms used in th",
+      "url": "https://github.com/VirusHacks/AdaptiveProjectManagerEnv/issues/324",
       "value": 0,
-      "desc": "`docs/GLOSSARY.md` was written before `docs/TUTORIAL.md`, `docs/RL.md` and `docs/EXTENDING.md`. Those guides use terms a newcomer from either side may not know, such as ARV, beta band, entrainment, pulse width, grader score versus reward, oracle, seed and episode length.\n\n**What to do:**\n- go throug"
+      "desc": "Contributors coming from software engineering may be unfamiliar with RL terms (`action_masks`, `MultiDiscrete`, `GRPO`, train/test seed splits, curriculum stages), while RL researchers may be unfamiliar with domain terms (`ramp-up cost`, `coordination tax`, `failure settlement`, `buy-vs-build`, `SCO"
     },
     {
       "source": "github_bounty",
-      "title": "Add a text render mode to the Gymnasium environment",
-      "url": "https://github.com/VirusHacks/parkinson-disease/issues/314",
+      "title": "Improve `scripts/play.py`: add `--show-rewards` breakdown and clean up `--scenar",
+      "url": "https://github.com/VirusHacks/AdaptiveProjectManagerEnv/issues/321",
       "value": 0,
-      "desc": "`MotorAssistGymEnv` declares `render_modes: []`. When debugging a policy you can't print the state with `env.render()`, which most Gymnasium users expect.\n\n**What to do:** support `render_mode=\"ansi\"` in `parkinsons_Motor/gym_env.py`:\n- `render()` returns a one-line string with the step, the action "
+      "desc": "`scripts/play.py` is the fastest way for newcomers to watch an agent play a scenario in the terminal. Two small quality-of-life improvements would make it much better for learning and debugging RL policies:\n\n1. **`--show-rewards` flag:** optionally print each step's `obs.reward`, `obs.raw_reward`, a"
     },
     {
       "source": "github_bounty",
-      "title": "[Habits] Add Habit Loop Trigger-Action-Reward Graph Validator in src/lib/habits/",
-      "url": "https://github.com/TheVicky1/Pact_OS/issues/871",
+      "title": "[Directory] Africa & Middle East: missing safe harbor quotes & policy links",
+      "url": "https://github.com/alfa-reza/worldwide-vdp/issues/10",
       "value": 0,
-      "desc": "### 🎯 Hacktoberfest 2026: Habit Loop Trigger-Action-Reward Graph Validator\n\n## What needs to be done\nImplement a pure TypeScript habit-chain validator in `src/lib/habits/cue-routine-reward.ts` that validates habit-stacking graphs (Cue $\\to$ Routine $\\to$ Reward) for orphan nodes, missing cues, and c"
+      "desc": "> **Philosophy:** We maintain the directory, not the validity of every program listed in it.\n\nTracks Africa and MENA entries in `data/programs/<COUNTRY_CODE>.json` with missing `safe_harbor_evidence` quotes or rate-limited/JS-blocked URLs.\n\n### Areas needing updates\n- [ ] **Africa**: AAUA exact emai"
     },
     {
       "source": "github_bounty",
-      "title": "Challenges: add a \"gentlest-trajectory\" challenge (lowest peak acceleration with",
-      "url": "https://github.com/autonomics-labs/arm-planning-is-not-magic/issues/70",
+      "title": "[Directory] Asia-Pacific: missing safe harbor quotes & policy links",
+      "url": "https://github.com/alfa-reza/worldwide-vdp/issues/9",
       "value": 0,
-      "desc": "## Context\n`python -m exercises challenge` scores three challenges against \"par\" (`exercises/challenges.py`, CLI in `exercises/__main__.py`). They all reward being **fast or cheap**. Chapter 10 makes the opposite point: a motion that uses the full acceleration limit is hard on the hardware and on th"
+      "desc": "> **Philosophy:** We maintain the directory, not the validity of every program listed in it.\n\nTracks Asia-Pacific entries in `data/programs/<COUNTRY_CODE>.json` with missing `safe_harbor_evidence` quotes or JS/403/429-blocked official URLs.\n\n### Areas needing updates\n- [ ] **South Asia**: SBTE Bihar"
     },
     {
       "source": "github_bounty",
-      "title": "Hub: share a summary of today's daily results",
-      "url": "https://github.com/TMHSDigital/GH-Arcade/issues/201",
+      "title": "[Directory] Europe: missing safe harbor quotes & policy links",
+      "url": "https://github.com/alfa-reza/worldwide-vdp/issues/8",
       "value": 0,
-      "desc": "## Summary\nThe hub knows which dailies were played today and each day's best, but there is no way to share them together. Sharing exists only one run at a time, from a game-over screen.\n\n## Where\n- `src/hub/dailies-today.ts:18-26` (\"Dailies today: 4 of 15 played\")\n- `src/hub/daily-banner.ts:26-27`, "
+      "desc": "> **Philosophy:** We maintain the directory, not the validity of every program listed in it.\n\nTracks European entries in `data/programs/<COUNTRY_CODE>.json` with missing `safe_harbor_evidence` quotes, updated policy URLs, or Hall of Fame links.\n\n### Areas needing updates\n- [ ] **Netherlands / Benelu"
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-07T22:21:01.435656",
+  "last_run": "2026-12-08T21:02:24.782694",
   "history": []
 }
