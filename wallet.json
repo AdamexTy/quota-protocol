@@ -7,6 +7,11 @@
       "cycle": 1,
       "result": "fail",
       "balance": 0
+    },
+    {
+      "cycle": 2,
+      "result": "fail",
+      "balance": 0
     }
   ]
 }

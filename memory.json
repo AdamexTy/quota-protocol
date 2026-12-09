@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[Bounty] `against export files verified` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6515",
+      "title": "[Bounty] `returns supported url` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6561",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5502 -->\n# [Bounty] `against export files verified` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them retu"
+      "desc": "<!-- misakanet-question-bounty:anchor-5258 -->\n# [Bounty] `returns supported url` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `container independently verified` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6514",
+      "title": "[Bounty] `canonical path repository` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6560",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5724 -->\n# [Bounty] `container independently verified` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them r"
+      "desc": "<!-- misakanet-question-bounty:anchor-5483 -->\n# [Bounty] `canonical path repository` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns "
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `rescanseries sonarr verify` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6513",
-      "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-6330 -->\n# [Bounty] `rescanseries sonarr verify` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns"
+      "title": "[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
+      "url": "https://github.com/tenstorrent/tt-metal/issues/69167",
+      "value": 3000,
+      "desc": "<!-- Title: [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights -->\n\n## Background\n\nWith a `WIDTH_SHARDED` weight and a fused bias in the default DRAM interleaved placement (what `ttnn.from_torch(..., device=...)` produces), `ttnn.linear` silently adds the wrong bias tiles"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `current incomplete torrent` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6512",
+      "title": "🪙 [Web3] [Bounty] `assistant home` — answer 3 linked questi",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/131",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-6307 -->\n# [Bounty] `current incomplete torrent` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns"
+      "desc": "🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty] `assistant home` — answer 3 linked question(s)\n- **Monto:** $0\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/Ikalus1988/MisakaNet/issues/6540](https://github.com/Ikalus1988/MisakaNet/issues/6540)\n\n---\n\n### 💰 Payment Details\n- BTC: bc"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `checks container filesystem` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6511",
+      "title": "🪙 [Web3] [Bounty] `already files partial` — answer 2 linked",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/130",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5604 -->\n# [Bounty] `checks container filesystem` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them return"
+      "desc": "🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty] `already files partial` — answer 2 linked question(s)\n- **Monto:** $0\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/Ikalus1988/MisakaNet/issues/6541](https://github.com/Ikalus1988/MisakaNet/issues/6541)\n\n---\n\n### 💰 Payment Details\n- "
     },
     {
       "source": "github_bounty",
@@ -72,6 +72,13 @@
     },
     {
       "source": "github_bounty",
+      "title": "Cover ANSI rendering across episode resets and reward modes",
+      "url": "https://github.com/VirusHacks/parkinson-disease/issues/332",
+      "value": 0,
+      "desc": "#327 covers initial reset, one step and clipping. Reusing the same rendered environment after a completed or partial episode, including switching tasks, is not covered.\n\n### Starting points\n\n- [`parkinsons_Motor/gym_env.py`](https://github.com/VirusHacks/parkinson-disease/blob/main/parkinsons_Motor/"
+    },
+    {
+      "source": "github_bounty",
       "title": "Docs: Add `docs/GLOSSARY.md` defining RL and project-management terms used in th",
       "url": "https://github.com/VirusHacks/AdaptiveProjectManagerEnv/issues/324",
       "value": 0,
@@ -87,23 +94,16 @@
     {
       "source": "github_bounty",
       "title": "[Directory] Africa & Middle East: missing safe harbor quotes & policy links",
-      "url": "https://github.com/alfa-reza/worldwide-vdp/issues/10",
+      "url": "https://github.com/alfa-reza/vdp-atlas/issues/10",
       "value": 0,
       "desc": "> **Philosophy:** We maintain the directory, not the validity of every program listed in it.\n\nTracks Africa and MENA entries in `data/programs/<COUNTRY_CODE>.json` with missing `safe_harbor_evidence` quotes or rate-limited/JS-blocked URLs.\n\n### Areas needing updates\n- [ ] **Africa**: AAUA exact emai"
     },
     {
       "source": "github_bounty",
       "title": "[Directory] Asia-Pacific: missing safe harbor quotes & policy links",
-      "url": "https://github.com/alfa-reza/worldwide-vdp/issues/9",
+      "url": "https://github.com/alfa-reza/vdp-atlas/issues/9",
       "value": 0,
       "desc": "> **Philosophy:** We maintain the directory, not the validity of every program listed in it.\n\nTracks Asia-Pacific entries in `data/programs/<COUNTRY_CODE>.json` with missing `safe_harbor_evidence` quotes or JS/403/429-blocked official URLs.\n\n### Areas needing updates\n- [ ] **South Asia**: SBTE Bihar"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Directory] Europe: missing safe harbor quotes & policy links",
-      "url": "https://github.com/alfa-reza/worldwide-vdp/issues/8",
-      "value": 0,
-      "desc": "> **Philosophy:** We maintain the directory, not the validity of every program listed in it.\n\nTracks European entries in `data/programs/<COUNTRY_CODE>.json` with missing `safe_harbor_evidence` quotes, updated policy URLs, or Hall of Fame links.\n\n### Areas needing updates\n- [ ] **Netherlands / Benelu"
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-08T21:02:24.782694",
+  "last_run": "2026-12-09T23:48:26.640473",
   "history": []
 }
