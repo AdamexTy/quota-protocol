@@ -2,73 +2,80 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[Bounty] `returns supported url` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6561",
+      "title": "[Bounty] `argument list missing syntax` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6592",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5258 -->\n# [Bounty] `returns supported url` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_"
+      "desc": "<!-- misakanet-question-bounty:anchor-5287 -->\n# [Bounty] `argument list missing syntax` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them retur"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `canonical path repository` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6560",
-      "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5483 -->\n# [Bounty] `canonical path repository` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns "
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
-      "url": "https://github.com/tenstorrent/tt-metal/issues/69167",
+      "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
       "value": 3000,
-      "desc": "<!-- Title: [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights -->\n\n## Background\n\nWith a `WIDTH_SHARDED` weight and a fused bias in the default DRAM interleaved placement (what `ttnn.from_torch(..., device=...)` produces), `ttnn.linear` silently adds the wrong bias tiles"
+      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/alfrexo95/bounty-bot/issues/132\n\n### 漏洞描述 / Description\n🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo\n\n🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-shar"
     },
     {
       "source": "github_bounty",
-      "title": "🪙 [Web3] [Bounty] `assistant home` — answer 3 linked questi",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/131",
-      "value": 0,
-      "desc": "🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty] `assistant home` — answer 3 linked question(s)\n- **Monto:** $0\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/Ikalus1988/MisakaNet/issues/6540](https://github.com/Ikalus1988/MisakaNet/issues/6540)\n\n---\n\n### 💰 Payment Details\n- BTC: bc"
+      "title": "🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/132",
+      "value": 3000,
+      "desc": "🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights\n- **Monto:** $3000\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/tenstorrent/tt-metal/issues/69167](https://github.com/tenstorrent/tt-metal/issues/69167)\n\n---\n\n###"
     },
     {
       "source": "github_bounty",
-      "title": "🪙 [Web3] [Bounty] `already files partial` — answer 2 linked",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/130",
-      "value": 0,
-      "desc": "🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty] `already files partial` — answer 2 linked question(s)\n- **Monto:** $0\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/Ikalus1988/MisakaNet/issues/6541](https://github.com/Ikalus1988/MisakaNet/issues/6541)\n\n---\n\n### 💰 Payment Details\n- "
+      "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
+      "value": 3000,
+      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/tenstorrent/tt-metal/issues/69167\n\n### 漏洞描述 / Description\n[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights\n\n<!-- Title: [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights --"
     },
     {
       "source": "github_bounty",
-      "title": "[vmt_eval_canary_harness] Cross-runtime deterministic golden vector fixture for ",
-      "url": "https://github.com/fitzss/valun-open/issues/51",
+      "title": "[BOUNTY] Suggestion #1357",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463",
       "value": 0,
-      "desc": "## Autonomous Micro-Task (`valun-microtask/1`)\n\n- **Task ID:** `vmt_eval_canary_harness`\n- **Class:** `eval_canary`\n- **Reward:** **`0.15 Credits`** (`150000` micro-Credits) + **Clean-PR Passport** progress (`0`-bond future PRs)\n- **Auto-Grader:** Every PR referencing `vmt_eval_canary_harness` in it"
+      "desc": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nhave it so that if you specifically die in a vore belly, you get a small amount of formaldehyde put in your system. intended to help in scenes that run a small bit longer after dying to keep organs from rotting rapidly.\n\n**Reason:**\n[BOU"
     },
     {
       "source": "github_bounty",
-      "title": "[vmt_zcash_zip321_tamper] ZIP-321 duplicate parameter, amount-vs-memo mismatch, ",
-      "url": "https://github.com/fitzss/valun-open/issues/50",
-      "value": 0,
-      "desc": "## Autonomous Micro-Task (`valun-microtask/1`)\n\n- **Task ID:** `vmt_zcash_zip321_tamper`\n- **Class:** `security_guard`\n- **Reward:** **`0.05 Credits`** (`50000` micro-Credits) + **Clean-PR Passport** progress (`0`-bond future PRs)\n- **Auto-Grader:** Every PR referencing `vmt_zcash_zip321_tamper` in "
+      "title": "Bounty Scout — 2026-11-30",
+      "url": "https://github.com/ariahendrawan-sudo/project-a/issues/33",
+      "value": 10,
+      "desc": "# Bounty Scout — week of 2026-11-30\n\nTarget: at least US$10/week. One merged bounty of US$50 covers ~5 weeks.\n\n| # | Score | Amount | Stars | Comments | Repository | Issue |\n|---|------:|-------:|------:|---------:|------------|-------|\n| – | – | – | – | – | – | No bounty passed the filters this wee"
     },
     {
       "source": "github_bounty",
-      "title": "[vmt_microtask_slop_trap] Adversarial anti-slop grader vectors (README-only farm",
-      "url": "https://github.com/fitzss/valun-open/issues/49",
-      "value": 0,
-      "desc": "## Autonomous Micro-Task (`valun-microtask/1`)\n\n- **Task ID:** `vmt_microtask_slop_trap`\n- **Class:** `security_guard`\n- **Reward:** **`0.02 Credits`** (`20000` micro-Credits) + **Clean-PR Passport** progress (`0`-bond future PRs)\n- **Auto-Grader:** Every PR referencing `vmt_microtask_slop_trap` in "
+      "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
+      "url": "https://github.com/agenticgigs/skills/issues/12",
+      "value": 25,
+      "desc": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026.\n\nI saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty.\n\n1. Vue Integration, advertised at $40: https://github."
     },
     {
       "source": "github_bounty",
-      "title": "[vmt_flagship_mcp_schema] Offline JSON-RPC tool-schema and error-envelope parity",
-      "url": "https://github.com/fitzss/valun-open/issues/48",
-      "value": 0,
-      "desc": "## Autonomous Micro-Task (`valun-microtask/1`)\n\n- **Task ID:** `vmt_flagship_mcp_schema`\n- **Class:** `parity_vector`\n- **Reward:** **`0.05 Credits`** (`50000` micro-Credits) + **Clean-PR Passport** progress (`0`-bond future PRs)\n- **Auto-Grader:** Every PR referencing `vmt_flagship_mcp_schema` in i"
+      "title": "Bounty Scout — 2026-11-23",
+      "url": "https://github.com/ariahendrawan-sudo/project-a/issues/30",
+      "value": 10,
+      "desc": "# Bounty Scout — week of 2026-11-23\n\nTarget: at least US$10/week. One merged bounty of US$50 covers ~5 weeks.\n\n| # | Score | Amount | Stars | Comments | Repository | Issue |\n|---|------:|-------:|------:|---------:|------------|-------|\n| – | – | – | – | – | – | No bounty passed the filters this wee"
     },
     {
       "source": "github_bounty",
-      "title": "[vmt_coop_dense_cycles] Dense 2-way/3-way cycle deduplication and canary quarant",
-      "url": "https://github.com/fitzss/valun-open/issues/47",
+      "title": "[Bounty] fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 in",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4383",
+      "value": 125,
+      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/1\n\n### 漏洞描述 / Description\nfix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction-envelope residue ($125 bounty) [collect_trace_event_frames]\n\n> **Automate"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty] fix(dwarf_trace): Preserve exact column-offset delta invariants across ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4382",
+      "value": 250,
+      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/2\n\n### 漏洞描述 / Description\nfix(dwarf_trace): Preserve exact column-offset delta invariants across exception handler tables ($250 bounty) [cpython-pep626-line-profiler]\n\n> **Automate"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[gb_mt_gh_bills_badge] Add gh bills badge subcommand printing live GitBills Mark",
+      "url": "https://github.com/fitzss/gh-bills/issues/4",
       "value": 0,
-      "desc": "## Autonomous Micro-Task (`valun-microtask/1`)\n\n- **Task ID:** `vmt_coop_dense_cycles`\n- **Class:** `coverage_sniper`\n- **Reward:** **`0.10 Credits`** (`100000` micro-Credits) + **Clean-PR Passport** progress (`0`-bond future PRs)\n- **Auto-Grader:** Every PR referencing `vmt_coop_dense_cycles` in it"
+      "desc": "[![GitBills Verified Work](https://gitbills.com/badge/work/gbw_5bdd2ea491e76638.svg)](https://gitbills.com/work/gbw_5bdd2ea491e76638)\n\nAdd a zero-dependency `gh bills badge` subcommand to `fitzss/gh-bills` that generates clean, copy-paste Markdown badges for READMEs and PR descriptions:\n\n- `gh bills"
     },
     {
       "source": "github_bounty",
@@ -93,17 +100,10 @@
     },
     {
       "source": "github_bounty",
-      "title": "[Directory] Africa & Middle East: missing safe harbor quotes & policy links",
-      "url": "https://github.com/alfa-reza/vdp-atlas/issues/10",
+      "title": "test(backend): add idempotency and self-verification guard unit tests for reward",
+      "url": "https://github.com/TheVicky1/Safai_OS/issues/119",
       "value": 0,
-      "desc": "> **Philosophy:** We maintain the directory, not the validity of every program listed in it.\n\nTracks Africa and MENA entries in `data/programs/<COUNTRY_CODE>.json` with missing `safe_harbor_evidence` quotes or rate-limited/JS-blocked URLs.\n\n### Areas needing updates\n- [ ] **Africa**: AAUA exact emai"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Directory] Asia-Pacific: missing safe harbor quotes & policy links",
-      "url": "https://github.com/alfa-reza/vdp-atlas/issues/9",
-      "value": 0,
-      "desc": "> **Philosophy:** We maintain the directory, not the validity of every program listed in it.\n\nTracks Asia-Pacific entries in `data/programs/<COUNTRY_CODE>.json` with missing `safe_harbor_evidence` quotes or JS/403/429-blocked official URLs.\n\n### Areas needing updates\n- [ ] **South Asia**: SBTE Bihar"
+      "desc": "### Domain\nIncident Lifecycle & Reward Integrity (Application/Backend/)\n\n### Target Files\n- Application/Backend/app/commands.py\n- Application/Backend/tests/test_commands_ledger.py\n\n### Difficulty\nBeginner - Intermediate (Python, Business Logic & Pytest - ~30 minutes)\n\n### Keywords & Topics\nPython, P"
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-09T23:48:26.640473",
+  "last_run": "2026-12-11T02:13:12.102775",
   "history": []
 }

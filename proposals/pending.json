@@ -8,5 +8,15 @@
     "value_usd": 3000,
     "draft_path": "drafts/github_bounty-4568.md",
     "status": "pending"
+  },
+  {
+    "id": "prop-1796955192",
+    "created_at": "2026-12-11T02:13:12.103258",
+    "action_type": "open_pr",
+    "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+    "description": "Lead da github_bounty: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428\nValore stimato $3000",
+    "value_usd": 3000,
+    "draft_path": "drafts/github_bounty-2724.md",
+    "status": "pending"
   }
 ]
