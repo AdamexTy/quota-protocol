@@ -18,5 +18,15 @@
     "value_usd": 3000,
     "draft_path": "drafts/github_bounty-2724.md",
     "status": "pending"
+  },
+  {
+    "id": "prop-1797040850",
+    "created_at": "2026-12-12T02:00:50.787803",
+    "action_type": "open_pr",
+    "title": "[Bounty] fix(dwarf_trace): Preserve exact column-offset delta invariants across ",
+    "description": "Lead da github_bounty: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4382\nValore stimato $250",
+    "value_usd": 250,
+    "draft_path": "drafts/github_bounty-9034.md",
+    "status": "pending"
   }
 ]

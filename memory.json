@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[Bounty] `argument list missing syntax` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6592",
+      "title": "[Bounty] `assistant installed python` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6625",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5287 -->\n# [Bounty] `argument list missing syntax` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them retur"
+      "desc": "<!-- misakanet-question-bounty:anchor-5292 -->\n# [Bounty] `assistant installed python` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
-      "value": 3000,
-      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/alfrexo95/bounty-bot/issues/132\n\n### 漏洞描述 / Description\n🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo\n\n🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-shar"
-    },
-    {
-      "source": "github_bounty",
-      "title": "🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/132",
-      "value": 3000,
-      "desc": "🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights\n- **Monto:** $3000\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/tenstorrent/tt-metal/issues/69167](https://github.com/tenstorrent/tt-metal/issues/69167)\n\n---\n\n###"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
-      "value": 3000,
-      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/tenstorrent/tt-metal/issues/69167\n\n### 漏洞描述 / Description\n[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights\n\n<!-- Title: [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights --"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[BOUNTY] Suggestion #1357",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463",
+      "title": "[Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
       "value": 0,
-      "desc": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nhave it so that if you specifically die in a vore belly, you get a small amount of formaldehyde put in your system. intended to help in scenes that run a small bit longer after dying to keep organs from rotting rapidly.\n\n**Reason:**\n[BOU"
+      "desc": "<!-- misakanet-question-bounty:anchor-5466 -->\n# [Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[radar] SN open bounty 2026-12-11T23:16",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1466",
+      "value": 0,
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1629405\tStacker_Sports\t3\t903\t2100\t14\t7.7\t1448206\t3127\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,SIGNAL,SELF_POST_OPP\t🏈 Sunday Leaders Bounty • 2,100 sats\n```"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[20 JNZ] Field report: a watch-only node for 7 days on your hardware",
+      "url": "https://github.com/janzeerOrg/janzeer-node/issues/12",
+      "value": 0,
+      "desc": "We know how the node behaves on our own machines. We would like to know how it behaves on yours.\n\n**What to do:** `contrib/reports/<your-board-or-machine>.md`, one page.\n\n- Install a watch-only node from the published bundle or the Docker image (no registration, no coins) and leave it running for 7 "
+    },
+    {
+      "source": "github_bounty",
+      "title": "[50 JNZ] Telegram bot example",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/16",
+      "value": 0,
+      "desc": "**What to do:** `examples/telegram_bot/` with `bot.py`, `README.md` and `requirements.txt` (python-telegram-bot or aiogram; asyncio clients of the SDK).\n\n- `/block`: the latest block (height, hash, transactions, age). `/balance <address>`: the JNZ balance after validating the address with the SDK. `"
     },
     {
       "source": "github_bounty",
@@ -72,38 +72,38 @@
     },
     {
       "source": "github_bounty",
-      "title": "[gb_mt_gh_bills_badge] Add gh bills badge subcommand printing live GitBills Mark",
-      "url": "https://github.com/fitzss/gh-bills/issues/4",
+      "title": "Explain missing columns when a training dashboard receives the wrong CSV",
+      "url": "https://github.com/VirusHacks/parkinson-disease/issues/396",
       "value": 0,
-      "desc": "[![GitBills Verified Work](https://gitbills.com/badge/work/gbw_5bdd2ea491e76638.svg)](https://gitbills.com/work/gbw_5bdd2ea491e76638)\n\nAdd a zero-dependency `gh bills badge` subcommand to `fitzss/gh-bills` that generates clean, copy-paste Markdown badges for READMEs and PR descriptions:\n\n- `gh bills"
+      "desc": "## Why this helps\n\nplot_training_dashboard() indexes required columns directly. Passing an evaluator CSV instead of a training episode log currently leads to a low-level KeyError such as reward_total. A clear list of missing columns would help users choose the correct input.\n\n## What you need\n\nPytho"
     },
     {
       "source": "github_bounty",
-      "title": "Cover ANSI rendering across episode resets and reward modes",
-      "url": "https://github.com/VirusHacks/parkinson-disease/issues/332",
+      "title": "Protect the evaluator CSV schema and values with a small synthetic report",
+      "url": "https://github.com/VirusHacks/parkinson-disease/issues/385",
       "value": 0,
-      "desc": "#327 covers initial reset, one step and clipping. Reusing the same rendered environment after a completed or partial episode, including switching tasks, is not covered.\n\n### Starting points\n\n- [`parkinsons_Motor/gym_env.py`](https://github.com/VirusHacks/parkinson-disease/blob/main/parkinsons_Motor/"
+      "desc": "## Why this helps\n\nThe current CSV round-trip test checks row count and policy names. Users also rely on the other exported fields, correct ordering, and CSV quoting when loading a report into a spreadsheet or a script.\n\n## What you need\n\nPython csv.DictReader, dictionaries, and simple assertions. N"
     },
     {
       "source": "github_bounty",
-      "title": "Docs: Add `docs/GLOSSARY.md` defining RL and project-management terms used in th",
-      "url": "https://github.com/VirusHacks/AdaptiveProjectManagerEnv/issues/324",
+      "title": "Test that reusing a heuristic policy starts each episode with fresh state",
+      "url": "https://github.com/VirusHacks/parkinson-disease/issues/384",
       "value": 0,
-      "desc": "Contributors coming from software engineering may be unfamiliar with RL terms (`action_masks`, `MultiDiscrete`, `GRPO`, train/test seed splits, curriculum stages), while RL researchers may be unfamiliar with domain terms (`ramp-up cost`, `coordination tax`, `failure settlement`, `buy-vs-build`, `SCO"
+      "desc": "## Why this helps\n\nHeuristicPolicy remembers its last amplitude. The existing tests confirm make_policy() creates distinct objects, but they do not check a reused policy across episodes. run_episode() promises to call reset(), so previous episodes must not change a later result.\n\n## What you need\n\nP"
     },
     {
       "source": "github_bounty",
-      "title": "Improve `scripts/play.py`: add `--show-rewards` breakdown and clean up `--scenar",
-      "url": "https://github.com/VirusHacks/AdaptiveProjectManagerEnv/issues/321",
+      "title": "Streak",
+      "url": "https://github.com/suiramdev/jin/issues/25",
       "value": 0,
-      "desc": "`scripts/play.py` is the fastest way for newcomers to watch an agent play a scenario in the terminal. Two small quality-of-life improvements would make it much better for learning and debugging RL policies:\n\n1. **`--show-rewards` flag:** optionally print each step's `obs.reward`, `obs.raw_reward`, a"
+      "desc": "### Problem or use case\n\nA visible streak helps the learner keep a daily habit, as it does in Duolingo. It should reward meeting the daily goal without getting in the way of practice.\n\n### Proposed solution\n\nExpected result:\n- A day counts when the daily goal is met. Streak shown on home.\n\n### Alter"
     },
     {
       "source": "github_bounty",
-      "title": "test(backend): add idempotency and self-verification guard unit tests for reward",
-      "url": "https://github.com/TheVicky1/Safai_OS/issues/119",
+      "title": "fix(aac-server): enrollment accepts duplicate provider names and invalid values ",
+      "url": "https://github.com/aiacta-org/aiacta/issues/223",
       "value": 0,
-      "desc": "### Domain\nIncident Lifecycle & Reward Integrity (Application/Backend/)\n\n### Target Files\n- Application/Backend/app/commands.py\n- Application/Backend/tests/test_commands_ledger.py\n\n### Difficulty\nBeginner - Intermediate (Python, Business Logic & Pytest - ~30 minutes)\n\n### Keywords & Topics\nPython, P"
+      "desc": "**Package:** aac-server 1.0.15\n\n**Evidence** (`src/routes/enrollment.js:19-37,56-70`, `src/db/database.js:32`):\n- `providers.name` has no UNIQUE constraint, so the \"Provider with this name already exists\" 409 is dead code. Two providers with the same name can be created.\n- A non-string `domain` retu"
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-11T02:13:12.102775",
+  "last_run": "2026-12-12T02:00:50.787250",
   "history": []
 }
