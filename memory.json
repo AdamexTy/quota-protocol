@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[Bounty] `assistant installed python` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6625",
+      "title": "[radar] SN open bounty 2026-12-12T21:58",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1469",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5292 -->\n# [Bounty] `assistant installed python` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns"
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1629405\tStacker_Sports\t3\t903\t2100\t15\t30.4\t1448206\t3131\trecent@Stacker_Sports\tOPEN_BOUNTY,SELF_POST_OPP\t🏈 Sunday Leaders Bounty • 2,100 sats\n```"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
+      "title": "BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or documen",
+      "url": "https://github.com/bshelby88/raen-bounties/issues/39",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5466 -->\n# [Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of"
+      "desc": "**Bounty:** Audit the gateway's live 402 challenge across **all six paid tools**, and fix or document at least one real defect in that flow.\n\n**Target:** `POST https://raen-mcp-gateway.fly.dev/mcp` (source: `https://github.com/bshelby88/raen-mcp`). `tools/list` is free; each unpaid `tools/call` retu"
     },
     {
       "source": "github_bounty",
-      "title": "[radar] SN open bounty 2026-12-11T23:16",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1466",
+      "title": "BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT in",
+      "url": "https://github.com/bshelby88/raen-bounties/issues/38",
       "value": 0,
-      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1629405\tStacker_Sports\t3\t903\t2100\t14\t7.7\t1448206\t3127\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,SIGNAL,SELF_POST_OPP\t🏈 Sunday Leaders Bounty • 2,100 sats\n```"
+      "desc": "**Bounty:** Build a **small end-to-end wrapper around ONE paid gateway tool** — input in, real x402 payment, parsed result out — and ship it as a copy-paste example.\n\n**Target:** `POST https://raen-mcp-gateway.fly.dev/mcp` (MCP JSON-RPC). Pick one: `raen_contract_analysis` (contract text in → risk s"
     },
     {
       "source": "github_bounty",
-      "title": "[20 JNZ] Field report: a watch-only node for 7 days on your hardware",
-      "url": "https://github.com/janzeerOrg/janzeer-node/issues/12",
+      "title": "BOUNTY: Python x402 client for the MCP gateway paid tools/call (EIP-3009 -> real",
+      "url": "https://github.com/bshelby88/raen-bounties/issues/37",
       "value": 0,
-      "desc": "We know how the node behaves on our own machines. We would like to know how it behaves on yours.\n\n**What to do:** `contrib/reports/<your-board-or-machine>.md`, one page.\n\n- Install a watch-only node from the published bundle or the Docker image (no registration, no coins) and leave it running for 7 "
+      "desc": "**Bounty:** Write a **Python x402 v2 client for the RAEN MCP gateway's paid `tools/call`** using EIP-3009 `transferWithAuthorization`, and prove it with a **real on-chain settlement + the returned tool result**.\n\n**Target:** `POST https://raen-mcp-gateway.fly.dev/mcp` (MCP JSON-RPC 2.0). `initialize"
     },
     {
       "source": "github_bounty",
-      "title": "[50 JNZ] Telegram bot example",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/16",
-      "value": 0,
-      "desc": "**What to do:** `examples/telegram_bot/` with `bot.py`, `README.md` and `requirements.txt` (python-telegram-bot or aiogram; asyncio clients of the SDK).\n\n- `/block`: the latest block (height, hash, transactions, age). `/balance <address>`: the JNZ balance after validating the address with the SDK. `"
+      "title": "[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433",
+      "value": 925,
+      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/siccfo/sic-escrow/issues/24\n\n### 漏洞描述 / Description\nBounty W1-1 (15 USDC): Read-only SIC task board\n\n**Reward: 15 USDC** (worker receives 14.925 USDC after the 0.50% fee)\n\n## Goal\n\nA read-only web page that shows SIC tasks straight"
     },
     {
       "source": "github_bounty",
@@ -72,38 +72,38 @@
     },
     {
       "source": "github_bounty",
-      "title": "Explain missing columns when a training dashboard receives the wrong CSV",
-      "url": "https://github.com/VirusHacks/parkinson-disease/issues/396",
+      "title": "BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT in",
+      "url": "https://github.com/bshelby88/raen-bounties/issues/38",
       "value": 0,
-      "desc": "## Why this helps\n\nplot_training_dashboard() indexes required columns directly. Passing an evaluator CSV instead of a training episode log currently leads to a low-level KeyError such as reward_total. A clear list of missing columns would help users choose the correct input.\n\n## What you need\n\nPytho"
+      "desc": "**Bounty:** Build a **small end-to-end wrapper around ONE paid gateway tool** — input in, real x402 payment, parsed result out — and ship it as a copy-paste example.\n\n**Target:** `POST https://raen-mcp-gateway.fly.dev/mcp` (MCP JSON-RPC). Pick one: `raen_contract_analysis` (contract text in → risk s"
     },
     {
       "source": "github_bounty",
-      "title": "Protect the evaluator CSV schema and values with a small synthetic report",
-      "url": "https://github.com/VirusHacks/parkinson-disease/issues/385",
+      "title": "fix: referral `record_activity` silently pays nothing when `LifetimeRewardCap(to",
+      "url": "https://github.com/astera-hq/Astera/issues/1931",
       "value": 0,
-      "desc": "## Why this helps\n\nThe current CSV round-trip test checks row count and policy names. Users also rely on the other exported fields, correct ordering, and CSV quoting when loading a report into a spreadsheet or a script.\n\n## What you need\n\nPython csv.DictReader, dictionaries, and simple assertions. N"
+      "desc": "`record_activity` (contracts/referral/src/lib.rs:480) treats a missing `LifetimeRewardCap(token)` as a cap of 0 and returns 0. The referral program therefore pays nothing on a fresh deployment, and nothing reports why.\n\n**Fix:** treat an unset cap as uncapped or as a documented default, and emit an "
     },
     {
       "source": "github_bounty",
-      "title": "Test that reusing a heuristic policy starts each episode with fresh state",
-      "url": "https://github.com/VirusHacks/parkinson-disease/issues/384",
+      "title": "Test trajectory reward and final-grade bookkeeping with a three-step example",
+      "url": "https://github.com/VirusHacks/parkinson-disease/issues/462",
       "value": 0,
-      "desc": "## Why this helps\n\nHeuristicPolicy remembers its last amplitude. The existing tests confirm make_policy() creates distinct objects, but they do not check a reused policy across episodes. run_episode() promises to call reset(), so previous episodes must not change a later result.\n\n## What you need\n\nP"
+      "desc": "## Why this helps\n\nThe trajectory tests mostly record a complete real episode. They do not directly check the small bookkeeping contract of `add_step()`: reward totals, failed parses, step indices, and the final observation’s grade. A hand-calculated example will make failures much easier for newcom"
     },
     {
       "source": "github_bounty",
-      "title": "Streak",
-      "url": "https://github.com/suiramdev/jin/issues/25",
+      "title": "Review the Tajik (тоҷикӣ) glossary: 34 words",
+      "url": "https://github.com/Feruzbek1619/tilmoch/issues/5",
       "value": 0,
-      "desc": "### Problem or use case\n\nA visible streak helps the learner keep a daily habit, as it does in Duolingo. It should reward meeting the daily goal without getting in the way of practice.\n\n### Proposed solution\n\nExpected result:\n- A day counts when the daily goal is met. Streak shown on home.\n\n### Alter"
+      "desc": "## Help wanted: native Tajik speakers (тоҷикӣ)\n\nTilmoch teaches AI agents to translate apps, games and sites into Central Asian languages correctly. The Tajik words below were drafted by AI and **have not been checked by a native speaker yet**. Your check makes them trustworthy for every developer w"
     },
     {
       "source": "github_bounty",
-      "title": "fix(aac-server): enrollment accepts duplicate provider names and invalid values ",
-      "url": "https://github.com/aiacta-org/aiacta/issues/223",
+      "title": "Review the Kyrgyz (кыргызча) glossary: 34 words",
+      "url": "https://github.com/Feruzbek1619/tilmoch/issues/4",
       "value": 0,
-      "desc": "**Package:** aac-server 1.0.15\n\n**Evidence** (`src/routes/enrollment.js:19-37,56-70`, `src/db/database.js:32`):\n- `providers.name` has no UNIQUE constraint, so the \"Provider with this name already exists\" 409 is dead code. Two providers with the same name can be created.\n- A non-string `domain` retu"
+      "desc": "## Help wanted: native Kyrgyz speakers (кыргызча)\n\nTilmoch teaches AI agents to translate apps, games and sites into Central Asian languages correctly. The Kyrgyz words below were drafted by AI and **have not been checked by a native speaker yet**. Your check makes them trustworthy for every develop"
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-12T02:00:50.787250",
+  "last_run": "2026-12-13T00:47:45.445233",
   "history": []
 }
