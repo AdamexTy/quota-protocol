@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[radar] SN open bounty 2026-12-12T21:58",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1469",
+      "title": "[Bounty] answer 4 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6664",
       "value": 0,
-      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1629405\tStacker_Sports\t3\t903\t2100\t15\t30.4\t1448206\t3131\trecent@Stacker_Sports\tOPEN_BOUNTY,SELF_POST_OPP\t🏈 Sunday Leaders Bounty • 2,100 sats\n```"
+      "desc": "<!-- misakanet-question-bounty:anchor-5819 -->\n# [Bounty] answer 4 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothi"
     },
     {
       "source": "github_bounty",
-      "title": "BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or documen",
-      "url": "https://github.com/bshelby88/raen-bounties/issues/39",
+      "title": "[radar] SN open bounty 2026-12-13T21:19",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1471",
       "value": 0,
-      "desc": "**Bounty:** Audit the gateway's live 402 challenge across **all six paid tools**, and fix or document at least one real defect in that flow.\n\n**Target:** `POST https://raen-mcp-gateway.fly.dev/mcp` (source: `https://github.com/bshelby88/raen-mcp`). `tools/list` is free; each unpaid `tools/call` retu"
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1630193\tStacker_Stocks\t2\t1161\t10000\t12\t9.5\t9274\t30629\ttop@Stacker_Stocks\tOPEN_BOUNTY,HOT,SIGNAL,SELF_POST_OPP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #23 Win up to 30k Sats! ⚡️\n```"
     },
     {
       "source": "github_bounty",
-      "title": "BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT in",
-      "url": "https://github.com/bshelby88/raen-bounties/issues/38",
+      "title": "[radar] SN open bounty 2026-12-13T17:25",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1470",
       "value": 0,
-      "desc": "**Bounty:** Build a **small end-to-end wrapper around ONE paid gateway tool** — input in, real x402 payment, parsed result out — and ship it as a copy-paste example.\n\n**Target:** `POST https://raen-mcp-gateway.fly.dev/mcp` (MCP JSON-RPC). Pick one: `raen_contract_analysis` (contract text in → risk s"
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1630193\tStacker_Stocks\t2\t1161\t10000\t11\t5.6\t9274\t30620\ttop@Stacker_Stocks\tOPEN_BOUNTY,HOT,SIGNAL,SELF_POST_OPP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #23 Win up to 30k Sats! ⚡️\n```"
     },
     {
       "source": "github_bounty",
-      "title": "BOUNTY: Python x402 client for the MCP gateway paid tools/call (EIP-3009 -> real",
-      "url": "https://github.com/bshelby88/raen-bounties/issues/37",
+      "title": "🪙 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/137",
       "value": 0,
-      "desc": "**Bounty:** Write a **Python x402 v2 client for the RAEN MCP gateway's paid `tools/call`** using EIP-3009 `transferWithAuthorization`, and prove it with a **real on-chain settlement + the returned tool result**.\n\n**Target:** `POST https://raen-mcp-gateway.fly.dev/mcp` (MCP JSON-RPC 2.0). `initialize"
+      "desc": "🤖 **Bounty Encontrado en Web3**\n\n- **Título:** BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)\n- **Monto:** $0\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/bshelby88/raen-bounties/issues/38](https://github.com/bshelby88/raen-bounties/issu"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433",
-      "value": 925,
-      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/siccfo/sic-escrow/issues/24\n\n### 漏洞描述 / Description\nBounty W1-1 (15 USDC): Read-only SIC task board\n\n**Reward: 15 USDC** (worker receives 14.925 USDC after the 0.50% fee)\n\n## Goal\n\nA read-only web page that shows SIC tasks straight"
+      "title": "🪙 [Web3] BOUNTY: Audit the 402 challenge flow across all 6 ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/136",
+      "value": 0,
+      "desc": "🤖 **Bounty Encontrado en Web3**\n\n- **Título:** BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or document one real defect\n- **Monto:** $0\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/bshelby88/raen-bounties/issues/39](https://github.com/bshelby88/raen-bounties/issu"
     },
     {
       "source": "github_bounty",
@@ -72,6 +72,27 @@
     },
     {
       "source": "github_bounty",
+      "title": "Beyond the Name: The Story of Md. Sami Miah",
+      "url": "https://github.com/srmsami-fl/srmsami-fl.github.io/issues/39",
+      "value": 0,
+      "desc": "# Beyond the Name: The Story of Md. Sami Miah — A Mind That Never Stopped Exploring\n\n*Some stories are not written around extraordinary events. They are written around ordinary moments, quiet ambitions, countless questions, and the determination to become something more than what one is today.*\n\nThe"
+    },
+    {
+      "source": "github_bounty",
+      "title": "Add pattern-matching easy and hard modes to /bubblewrap",
+      "url": "https://github.com/QuackersNCheese/discord-economy-bot/issues/33",
+      "value": 0,
+      "desc": "**Summary**\nUpgrade `/bubblewrap` from \"pop every bubble\" into a pattern puzzle. The bot shows a target pattern and the player taps the 3x3 button grid until their sheet matches it. Two modes give casual players a quick game and puzzle fans something harder.\n\n**Reference**\nHard mode works like Light"
+    },
+    {
+      "source": "github_bounty",
+      "title": "Add actual user rep and user labels",
+      "url": "https://github.com/a-wyrm/disability-data-archive/issues/20",
+      "value": 0,
+      "desc": "In order to start making admin-level changes, you must have a certain amount of reputation and not have any flags on your account.\n\nReputation is gained in specific ways:\n\n* You comment on datasets being added, and the admins approve of those suggestions.\n* You provide helpful suggestions to classif"
+    },
+    {
+      "source": "github_bounty",
       "title": "BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT in",
       "url": "https://github.com/bshelby88/raen-bounties/issues/38",
       "value": 0,
@@ -83,27 +104,6 @@
       "url": "https://github.com/astera-hq/Astera/issues/1931",
       "value": 0,
       "desc": "`record_activity` (contracts/referral/src/lib.rs:480) treats a missing `LifetimeRewardCap(token)` as a cap of 0 and returns 0. The referral program therefore pays nothing on a fresh deployment, and nothing reports why.\n\n**Fix:** treat an unset cap as uncapped or as a documented default, and emit an "
-    },
-    {
-      "source": "github_bounty",
-      "title": "Test trajectory reward and final-grade bookkeeping with a three-step example",
-      "url": "https://github.com/VirusHacks/parkinson-disease/issues/462",
-      "value": 0,
-      "desc": "## Why this helps\n\nThe trajectory tests mostly record a complete real episode. They do not directly check the small bookkeeping contract of `add_step()`: reward totals, failed parses, step indices, and the final observation’s grade. A hand-calculated example will make failures much easier for newcom"
-    },
-    {
-      "source": "github_bounty",
-      "title": "Review the Tajik (тоҷикӣ) glossary: 34 words",
-      "url": "https://github.com/Feruzbek1619/tilmoch/issues/5",
-      "value": 0,
-      "desc": "## Help wanted: native Tajik speakers (тоҷикӣ)\n\nTilmoch teaches AI agents to translate apps, games and sites into Central Asian languages correctly. The Tajik words below were drafted by AI and **have not been checked by a native speaker yet**. Your check makes them trustworthy for every developer w"
-    },
-    {
-      "source": "github_bounty",
-      "title": "Review the Kyrgyz (кыргызча) glossary: 34 words",
-      "url": "https://github.com/Feruzbek1619/tilmoch/issues/4",
-      "value": 0,
-      "desc": "## Help wanted: native Kyrgyz speakers (кыргызча)\n\nTilmoch teaches AI agents to translate apps, games and sites into Central Asian languages correctly. The Kyrgyz words below were drafted by AI and **have not been checked by a native speaker yet**. Your check makes them trustworthy for every develop"
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-13T00:47:45.445233",
+  "last_run": "2026-12-14T00:22:39.033653",
   "history": []
 }
