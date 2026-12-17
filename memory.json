@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[Bounty] `argument rejected schema` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6777",
+      "title": "[BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiOS/nofx#15",
+      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/59",
+      "value": 50,
+      "desc": "Bounty: $50\nLanguage: Python\nScore: 108.9\nLink: https://github.com/digitopia376-sketch/bounty-board/issues/73\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
+    },
+    {
+      "source": "github_bounty",
+      "title": "[BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package cov",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/73",
+      "value": 50,
+      "desc": "Bounty: $50\nLanguage: Go\nScore: 118.8\nLink: https://github.com/NoFxAiOS/nofx/issues/1578\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty] `native there` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6787",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-6208 -->\n# [Bounty] `argument rejected schema` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `"
+      "desc": "<!-- misakanet-question-bounty:anchor-5384 -->\n# [Bounty] `native there` — answer 3 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — "
     },
     {
       "source": "github_bounty",
-      "title": "🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/140",
-      "value": 925,
-      "desc": "🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT,\n- **Monto:** $925\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/digitopia376-sketch/bounty-board/issues/"
+      "title": "[BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] ",
+      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/57",
+      "value": 430,
+      "desc": "Bounty: $430\nLanguage: Python\nScore: 936.1\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
     },
     {
       "source": "github_bounty",
-      "title": "🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/139",
-      "value": 3000,
-      "desc": "🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou\n- **Monto:** $3000\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/digitopia376-sketch/bounty-board/issue"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/39",
-      "value": 100,
-      "desc": "**Prime :** $100\n**Langage :** Python\n**Score :** 17.2\n**Lien :** https://github.com/tenstorrent/tt-metal/issues/64732\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %."
-    },
-    {
-      "source": "github_bounty",
-      "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/38",
-      "value": 2000,
-      "desc": "**Prime :** $2000\n**Langage :** Python\n**Score :** 300.0\n**Lien :** https://github.com/tenstorrent/tt-metal/issues/65437\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %."
+      "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] No",
+      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/56",
+      "value": 50,
+      "desc": "Bounty: $50\nLanguage: Python\nScore: 108.9\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
     },
     {
       "source": "github_bounty",
@@ -72,6 +72,20 @@
     },
     {
       "source": "github_bounty",
+      "title": "Stale comments: referral claw-back note and treasury-settlements controller desc",
+      "url": "https://github.com/Konfirm-xyz/konfirm-backend/issues/455",
+      "value": 0,
+      "desc": "## Summary\nTwo comments describe broken states that no longer exist, which sends contributors after ghost bugs. referral-rewards.service.ts says the admin claw-back queries a non-existent `referral_rewards` table, and the treasury controller says admin.controller.ts doesn't compile.\n\n## Evidence\n- `"
+    },
+    {
+      "source": "github_bounty",
+      "title": "AdminReferralsService.list's activated flag ignores MIN_REFERRAL_QUALIFYING_AMOU",
+      "url": "https://github.com/Konfirm-xyz/konfirm-backend/issues/449",
+      "value": 2,
+      "desc": "## Summary\n#345 fixed the merchant-facing badge to use the reward sweep's real `>= MIN_REFERRAL_QUALIFYING_AMOUNT_USDC` threshold, but the admin view still counts any paid payment, dust included. Admins see referrals as activated that will never earn a reward.\n\n## Evidence\n- `src/admin/admin-referra"
+    },
+    {
+      "source": "github_bounty",
       "title": "Idea 4: The Street With No Steps",
       "url": "https://github.com/AndriiShramko/shramko-million-moves/issues/5",
       "value": 0,
@@ -92,20 +106,6 @@
       "desc": "### Summary\nBring `docs/ARCHITECTURE.md` and `iPredict-Project-Structure.md` up to date with the actual system architecture, Next.js 16 / React 19 frontend, backend API, PostgreSQL/Redis, chain indexer, and optimistic oracle daemon.\n\n### Problem / Motivation\n`docs/ARCHITECTURE.md` (lines 5-38) still"
     },
     {
-      "source": "github_bounty",
-      "title": "[DATABASE] feat(migrations): add player_achievements and achievement_unlocks sch",
-      "url": "https://github.com/Kaycee276/Chesster/issues/851",
-      "value": 0,
-      "desc": "# [DATABASE] feat(migrations): add player_achievements and achievement_unlocks schema tables with unique constraints\n\n## Metadata\n| Field | Value |\n|---|---|\n| **Domain** | Database |\n| **Difficulty** | Easy (1–2 Days) |\n| **Effort Estimate** | `effort: 3h` |\n| **Priority** | P2-Medium |\n| **Labels*"
-    },
-    {
-      "source": "github_bounty",
-      "title": "Expose a re-executor's recorded vote, weight and lock state from EscrowGate",
-      "url": "https://github.com/DevQwinB/Verity/issues/487",
-      "value": 0,
-      "desc": "## Summary\n\nEscrowGate keeps a full record of every replay vote: which way it went, the stake it was counted with, whether its stake lock was released, whether it was slashed and how much reward it has drawn. None of this can be read back on-chain. A client can only rebuild it from events, so a miss"
-    },
-    {
       "source": "article",
       "title": "Come ho automatizzato i deploy con Python",
       "value": 0,
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-16T19:13:53.205594",
+  "last_run": "2026-12-17T15:31:20.825387",
   "history": []
 }
