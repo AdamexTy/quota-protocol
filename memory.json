@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiOS/nofx#15",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/59",
-      "value": 50,
-      "desc": "Bounty: $50\nLanguage: Python\nScore: 108.9\nLink: https://github.com/digitopia376-sketch/bounty-board/issues/73\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
-    },
-    {
-      "source": "github_bounty",
-      "title": "[BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package cov",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/73",
-      "value": 50,
-      "desc": "Bounty: $50\nLanguage: Go\nScore: 118.8\nLink: https://github.com/NoFxAiOS/nofx/issues/1578\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Bounty] `native there` — answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6787",
+      "title": "[Bounty] `native path supported there` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6861",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5384 -->\n# [Bounty] `native there` — answer 3 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — "
+      "desc": "<!-- misakanet-question-bounty:anchor-5794 -->\n# [Bounty] `native path supported there` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them return"
     },
     {
       "source": "github_bounty",
-      "title": "[BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] ",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/57",
-      "value": 430,
-      "desc": "Bounty: $430\nLanguage: Python\nScore: 936.1\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
+      "title": "[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose",
+      "url": "https://github.com/Directcode2/floky-board/issues/114",
+      "value": 100,
+      "desc": "Bounty: $100\nLanguage: Python\nScore: 13.3\nLink: https://github.com/tenstorrent/tt-metal/issues/64732\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
     },
     {
       "source": "github_bounty",
-      "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] No",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/56",
+      "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec",
+      "url": "https://github.com/Directcode2/floky-board/issues/113",
+      "value": 2000,
+      "desc": "Bounty: $2000\nLanguage: Python\nScore: 266.6\nLink: https://github.com/tenstorrent/tt-metal/issues/65437\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
+    },
+    {
+      "source": "github_bounty",
+      "title": "[BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance",
+      "url": "https://github.com/Directcode2/floky-board/issues/112",
+      "value": 5000,
+      "desc": "Bounty: $5000\nLanguage: Python\nScore: 1000.0\nLink: https://github.com/tenstorrent/tt-metal/issues/69121\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
+    },
+    {
+      "source": "github_bounty",
+      "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio",
+      "url": "https://github.com/Directcode2/floky-board/issues/111",
       "value": 50,
-      "desc": "Bounty: $50\nLanguage: Python\nScore: 108.9\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
+      "desc": "Bounty: $50\nLanguage: Python\nScore: 1.9\nLink: https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
     },
     {
       "source": "github_bounty",
@@ -72,6 +72,27 @@
     },
     {
       "source": "github_bounty",
+      "title": "Check the offline SDK example on a native Windows PC",
+      "url": "https://github.com/b726710-a11y/black-and-white-reconstruction/issues/2",
+      "value": 0,
+      "desc": "The existing Windows checks used Wine. A Windows user can give us a valuable, narrow result without running either game.\n\n### What to try\n\nUse a fresh checkout, Python 3.11+ and a C++20 g++ toolchain in PowerShell.\n\n```powershell\npy -3 tools/first_run.py --compiler g++\n```\n\nThe example creates a tem"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Earn] Remove unsupported staking duration promises from the form",
+      "url": "https://github.com/SO4-Markets/interface/issues/1212",
+      "value": 0,
+      "desc": "## Context\n\nThe dialog offers 1×, 1.5× and 2× while useStakeMutation explicitly ignores durationMultiplier.\n\n## Acceptance criteria\n\n- [ ] Remove the ineffective choice and unused payload field or render the duration as unavailable. Keep the actual stake and unstake signatures intact.\n- [ ] Test bot"
+    },
+    {
+      "source": "github_bounty",
+      "title": "Add a missing recipe, or the slabs and stairs of a rock",
+      "url": "https://github.com/rustcraft-dev/rustcraft/issues/271",
+      "value": 0,
+      "desc": "Some blocks that a player would expect to craft, or to cut into slabs and stairs, have no recipe yet. Recipes are data, in `assets/content/rustcraft/recipes.ron` and `crafting.ron`:\n\n```ron\n(out: \"paper\", count: 3, pattern: [\"RRR\"], key: {'R': \"reed\"}),\n```\n\nThe rocks get their slab, stairs, low wal"
+    },
+    {
+      "source": "github_bounty",
       "title": "Stale comments: referral claw-back note and treasury-settlements controller desc",
       "url": "https://github.com/Konfirm-xyz/konfirm-backend/issues/455",
       "value": 0,
@@ -83,27 +104,6 @@
       "url": "https://github.com/Konfirm-xyz/konfirm-backend/issues/449",
       "value": 2,
       "desc": "## Summary\n#345 fixed the merchant-facing badge to use the reward sweep's real `>= MIN_REFERRAL_QUALIFYING_AMOUNT_USDC` threshold, but the admin view still counts any paid payment, dust included. Admins see referrals as activated that will never earn a reward.\n\n## Evidence\n- `src/admin/admin-referra"
-    },
-    {
-      "source": "github_bounty",
-      "title": "Idea 4: The Street With No Steps",
-      "url": "https://github.com/AndriiShramko/shramko-million-moves/issues/5",
-      "value": 0,
-      "desc": "**Hook:** \"One street for the whole world. Everyone adds one tile. No steps allowed.\"\n\n## The idea in short\n\nYou say: \"Here is the three-step entrance of my clinic. Make a way in for a wheelchair, cheap, from plywood.\" A wheel rolls in on the left and out on the right; your tile stays in the street "
-    },
-    {
-      "source": "github_bounty",
-      "title": "Document BountySummary schema change in migration guide",
-      "url": "https://github.com/mergemint-mint/mergemint-contracts/issues/1421",
-      "value": 0,
-      "desc": "## Description\n`CHANGELOG.md` notes a `BountySummary` schema change (`reward_token` populated from real value). Document the migration path.\n\n## Requirements and context\n- Off-chain consumers that cached summaries with the placeholder address must re-fetch\n- Add a versioned migration step in `docs/m"
-    },
-    {
-      "source": "github_bounty",
-      "title": "docs(architecture): update docs/ARCHITECTURE.md and iPredict-Project-Structure.m",
-      "url": "https://github.com/smokeylenz1-commits/stellar-nintendo-crest/issues/497",
-      "value": 0,
-      "desc": "### Summary\nBring `docs/ARCHITECTURE.md` and `iPredict-Project-Structure.md` up to date with the actual system architecture, Next.js 16 / React 19 frontend, backend API, PostgreSQL/Redis, chain indexer, and optimistic oracle daemon.\n\n### Problem / Motivation\n`docs/ARCHITECTURE.md` (lines 5-38) still"
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-17T15:31:20.825387",
+  "last_run": "2026-12-18T15:31:12.228539",
   "history": []
 }
