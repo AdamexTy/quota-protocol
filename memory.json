@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[Bounty] `native path supported there` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6861",
+      "title": "[Bounty] `files local path task` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6865",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-5794 -->\n# [Bounty] `native path supported there` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them return"
+      "desc": "<!-- misakanet-question-bounty:anchor-4129 -->\n# [Bounty] `files local path task` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_"
     },
     {
       "source": "github_bounty",
-      "title": "[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose",
-      "url": "https://github.com/Directcode2/floky-board/issues/114",
-      "value": 100,
-      "desc": "Bounty: $100\nLanguage: Python\nScore: 13.3\nLink: https://github.com/tenstorrent/tt-metal/issues/64732\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
+      "title": "[radar] SN open bounty 2026-12-19T11:53",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1479",
+      "value": 0,
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1632866\tStacker_Sports\t3\t742\t2100\t7\t24.9\t1448206\t3167\trecent@Stacker_Sports\tOPEN_BOUNTY,SELF_POST_OPP\t🏈 Sunday Leaders Bounty • 2,100 sats\n```"
     },
     {
       "source": "github_bounty",
-      "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec",
-      "url": "https://github.com/Directcode2/floky-board/issues/113",
-      "value": 2000,
-      "desc": "Bounty: $2000\nLanguage: Python\nScore: 266.6\nLink: https://github.com/tenstorrent/tt-metal/issues/65437\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
-    },
-    {
-      "source": "github_bounty",
-      "title": "[BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance",
-      "url": "https://github.com/Directcode2/floky-board/issues/112",
-      "value": 5000,
-      "desc": "Bounty: $5000\nLanguage: Python\nScore: 1000.0\nLink: https://github.com/tenstorrent/tt-metal/issues/69121\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
-    },
-    {
-      "source": "github_bounty",
-      "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio",
-      "url": "https://github.com/Directcode2/floky-board/issues/111",
+      "title": "[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: pars",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528",
       "value": 50,
-      "desc": "Bounty: $50\nLanguage: Python\nScore: 1.9\nLink: https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
+      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Directcode2/floky-board/issues/111\n\n### 漏洞描述 / Description\n[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit\n\nBounty: $50\nLanguage: Python\nScore: 1.9\nLink: https://github.com/"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527",
+      "value": 5000,
+      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Directcode2/floky-board/issues/112\n\n### 漏洞描述 / Description\n[BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on \n\nBounty: $5000\nLanguage: Python\nScore: 1000.0\nL"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4525",
+      "value": 100,
+      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Directcode2/floky-board/issues/114\n\n### 漏洞描述 / Description\n[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi\n\nBounty: $100\nLanguage: Python\nScore: 13.3\nLink:"
     },
     {
       "source": "github_bounty",
@@ -72,38 +72,38 @@
     },
     {
       "source": "github_bounty",
-      "title": "Check the offline SDK example on a native Windows PC",
-      "url": "https://github.com/b726710-a11y/black-and-white-reconstruction/issues/2",
+      "title": "[Feature Request] Native fisheye / wide-FOV camera models and single-pass instan",
+      "url": "https://github.com/xkqin/SpatialRT/issues/22",
       "value": 0,
-      "desc": "The existing Windows checks used Wine. A Windows user can give us a valuable, narrow result without running either game.\n\n### What to try\n\nUse a fresh checkout, Python 3.11+ and a C++20 g++ toolchain in PowerShell.\n\n```powershell\npy -3 tools/first_run.py --compiler g++\n```\n\nThe example creates a tem"
+      "desc": "### Motivation\n\nSpatialRT's `SplitSpace` Mode-B operator already stores full `360°` spherical RGB-D light-field probes in shared GPU/NPU memory and traces per-pixel ray directions `d(u, v)` directly in registers.\n\nUnlike traditional rasterization pipelines (which must render 4–6 cubemap passes per c"
     },
     {
       "source": "github_bounty",
-      "title": "[Earn] Remove unsupported staking duration promises from the form",
-      "url": "https://github.com/SO4-Markets/interface/issues/1212",
+      "title": "Document how policy names appear in evaluator JSON, CSV and Markdown",
+      "url": "https://github.com/VirusHacks/parkinson-disease/issues/584",
       "value": 0,
-      "desc": "## Context\n\nThe dialog offers 1×, 1.5× and 2× while useStakeMutation explicitly ignores durationMultiplier.\n\n## Acceptance criteria\n\n- [ ] Remove the ineffective choice and unused payload field or render the duration as unavailable. Keep the actual stake and unstake signatures intact.\n- [ ] Test bot"
+      "desc": "## Why this helps\n\nEvaluator output formats carry policy names in different ways. A compact example would help contributors understand the oracle label in Markdown and the separate privileged field in machine-readable reports.\n\n## Starting points\n\n- [`docs/EVALUATOR_CSV_RECIPE.md`](https://github.co"
     },
     {
       "source": "github_bounty",
-      "title": "Add a missing recipe, or the slabs and stairs of a rock",
-      "url": "https://github.com/rustcraft-dev/rustcraft/issues/271",
+      "title": "Show a minimal Python example that reads one saved trajectory step",
+      "url": "https://github.com/VirusHacks/parkinson-disease/issues/581",
       "value": 0,
-      "desc": "Some blocks that a player would expect to craft, or to cut into slabs and stairs, have no recipe yet. Recipes are data, in `assets/content/rustcraft/recipes.ron` and `crafting.ron`:\n\n```ron\n(out: \"paper\", count: 3, pattern: [\"RRR\"], key: {'R': \"reed\"}),\n```\n\nThe rocks get their slab, stairs, low wal"
+      "desc": "## Why this helps\n\nThe trajectory docs explain plotting, but a tiny standard-library example can help contributors who want to inspect metadata or rewards without installing Matplotlib.\n\n## Starting points\n\n- [`docs/EXTENDING.md`](https://github.com/VirusHacks/parkinson-disease/blob/main/docs/EXTEND"
     },
     {
       "source": "github_bounty",
-      "title": "Stale comments: referral claw-back note and treasury-settlements controller desc",
-      "url": "https://github.com/Konfirm-xyz/konfirm-backend/issues/455",
+      "title": "Reset ANSI rendering state when a Gymnasium episode is reset",
+      "url": "https://github.com/VirusHacks/parkinson-disease/issues/574",
       "value": 0,
-      "desc": "## Summary\nTwo comments describe broken states that no longer exist, which sends contributors after ghost bugs. referral-rewards.service.ts says the admin claw-back queries a non-existent `referral_rewards` table, and the treasury controller says admin.controller.ts doesn't compile.\n\n## Evidence\n- `"
+      "desc": "## Why this helps\n\nAfter a step, render() shows the last action and reward. Reset should clear those values so the new episode starts with the documented “action -” and “reward -” display, even when the previous episode had terminated. The reset implementation clears these fields; pin the behavior s"
     },
     {
       "source": "github_bounty",
-      "title": "AdminReferralsService.list's activated flag ignores MIN_REFERRAL_QUALIFYING_AMOU",
-      "url": "https://github.com/Konfirm-xyz/konfirm-backend/issues/449",
-      "value": 2,
-      "desc": "## Summary\n#345 fixed the merchant-facing badge to use the reward sweep's real `>= MIN_REFERRAL_QUALIFYING_AMOUNT_USDC` threshold, but the admin view still counts any paid payment, dust included. Admins see referrals as activated that will never earn a reward.\n\n## Evidence\n- `src/admin/admin-referra"
+      "title": "[Docs] Add READMEs to the four examples that have none",
+      "url": "https://github.com/Soroban-Cookbook/Soroban-Cookbook-/issues/1614",
+      "value": 0,
+      "desc": "## Context\nEvery example is supposed to ship a README that explains what it teaches. These have none:\n- `examples/intermediate/ajo`\n- `examples/tokens/03-pausable-token`\n- `examples/tokens/06-reward-token`\n- `examples/advanced/16-cross-contract-integration-testing`\n\n## What each README should contai"
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-18T15:31:12.228539",
+  "last_run": "2026-12-19T14:49:50.272341",
   "history": []
 }
