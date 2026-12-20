@@ -2,38 +2,45 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[Bounty] `files local path task` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6865",
+      "title": "[radar] SN open bounty 2026-12-20T13:11",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1481",
       "value": 0,
-      "desc": "<!-- misakanet-question-bounty:anchor-4129 -->\n# [Bounty] `files local path task` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_"
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1633870\tStacker_Stocks\t2\t0\t10000\t2\t2.4\t9274\t30860\ttop@Stacker_Stocks\tOPEN_BOUNTY,LOW_COMP\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #24 Win up to 20k Sats! ⚡️\n```"
     },
     {
       "source": "github_bounty",
-      "title": "[radar] SN open bounty 2026-12-19T11:53",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1479",
+      "title": "[Bounty] `available command portable preserves` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6869",
       "value": 0,
-      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1632866\tStacker_Sports\t3\t742\t2100\t7\t24.9\t1448206\t3167\trecent@Stacker_Sports\tOPEN_BOUNTY,SELF_POST_OPP\t🏈 Sunday Leaders Bounty • 2,100 sats\n```"
+      "desc": "<!-- misakanet-question-bounty:anchor-6091 -->\n# [Bounty] `available command portable preserves` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of th"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: pars",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528",
-      "value": 50,
-      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Directcode2/floky-board/issues/111\n\n### 漏洞描述 / Description\n[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit\n\nBounty: $50\nLanguage: Python\nScore: 1.9\nLink: https://github.com/"
+      "title": "[Bounty] `way` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6868",
+      "value": 0,
+      "desc": "<!-- misakanet-question-bounty:anchor-6292 -->\n# [Bounty] `way` — answer 3 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there "
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527",
-      "value": 5000,
-      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Directcode2/floky-board/issues/112\n\n### 漏洞描述 / Description\n[BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on \n\nBounty: $5000\nLanguage: Python\nScore: 1000.0\nL"
+      "title": "[BOUNTY] Suggestion #1390",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1480",
+      "value": 0,
+      "desc": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nbased off of the latest <#1286464904450146409> - change the clumsy tail quirk to cause items to spin visually (with no mechanical impact, i.e. liquids inside spinning), with maybe like an easily changeable 10% chance or something of movi"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4525",
-      "value": 100,
-      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Directcode2/floky-board/issues/114\n\n### 漏洞描述 / Description\n[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi\n\nBounty: $100\nLanguage: Python\nScore: 13.3\nLink:"
+      "title": "[radar] SN open bounty 2026-12-20T11:58",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1480",
+      "value": 0,
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1633870\tStacker_Stocks\t2\t0\t10000\t1\t1.2\t9274\t30860\ttop@Stacker_Stocks\tOPEN_BOUNTY,LOW_COMP,FRESH\tStacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #24 Win up to 20k Sats! ⚡️\n```"
+    },
+    {
+      "source": "github_bounty",
+      "title": "Freelance/job sites with free (no-points) proposals: candidates for new automati",
+      "url": "https://github.com/yennanliu/agent_auto_system/issues/183",
+      "value": 0,
+      "desc": "## Context\n\n`tasker_apply` (tasker.com.tw) has hit a hard wall: after a few free proposals, every submit returns `{\"status\":\"5700369\"}`. The account wallet (`/api/member/wallet/info`) shows `point_balance: 0`, `quota_balance: 0`, no subscription, so the code is almost certainly \"out of points/quota\""
     },
     {
       "source": "github_bounty",
@@ -65,10 +72,31 @@
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] fix(dwarf_trace): Preserve exact column-offset delta invariants across ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4382",
-      "value": 250,
-      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/2\n\n### 漏洞描述 / Description\nfix(dwarf_trace): Preserve exact column-offset delta invariants across exception handler tables ($250 bounty) [cpython-pep626-line-profiler]\n\n> **Automate"
+      "title": "Map episode endings to Over and Cut · Explicar os finais de episódio com Over e ",
+      "url": "https://github.com/Marcux777/sucuri/issues/3",
+      "value": 0,
+      "desc": "## English\n\nTurn **E3–E4** into a small reference table for people reading the [environment contracts](https://github.com/Marcux777/sucuri/blob/main/docs/specification.md#environments). This is a documentation contribution. You can complete it without installing Gymnasium or writing an agent.\n\n- Cov"
+    },
+    {
+      "source": "github_bounty",
+      "title": "Unit tests: the moves and the reward of one step of the Q-learning planner",
+      "url": "https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/issues/631",
+      "value": 0,
+      "desc": "Part of #103\n\n## Problem\n`QLearningPathPlanner` (`src/components/plan/q_learning/q_learning_path_planner.py`) learns on a grid of cells `(row, col)`, where the row is y and the column is x. Two parts decide what it learns:\n- `precompute_valid_actions()` lists the moves allowed from each free cell. A"
+    },
+    {
+      "source": "github_bounty",
+      "title": "Roadmap",
+      "url": "https://github.com/keiko-research/Bug-Bounty-SelfHosted-Program/issues/1",
+      "value": 0,
+      "desc": "What is done, and what is next.\n\n## Done\n\n- [x] 76 self-hosted programs with reward tables, USD only\n- [x] JSON, CSV, RSS feed, chart, and Docker image\n- [x] New programs screened every day, checked on their own page first\n- [x] Program links checked every week, dead links open an issue\n- [x] README"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[GameDev]🔫 THE ONLY THING THEY FEAR IS ANALYSIS!?",
+      "url": "https://github.com/opencodeiiita/TechTonic-3.0/issues/288",
+      "value": 0,
+      "desc": "# 🔫 THE ONLY THING THEY FEAR IS ANALYSIS!?\n\n<sub>🎮 WELCOME BACK, PLAYER ONE! TIME TO PUT YOUR REFLEXES TO THE TEST.</sub>\n\n**NEW QUEST UNLOCKED: UNDERSTAND THE CHAOS!**\n\nEver wondered what makes a fast-paced shooter so ridiculously satisfying?\n\nToday, we're putting you inside **ULTRAKILL**, a fast, "
     },
     {
       "source": "github_bounty",
@@ -76,34 +104,6 @@
       "url": "https://github.com/xkqin/SpatialRT/issues/22",
       "value": 0,
       "desc": "### Motivation\n\nSpatialRT's `SplitSpace` Mode-B operator already stores full `360°` spherical RGB-D light-field probes in shared GPU/NPU memory and traces per-pixel ray directions `d(u, v)` directly in registers.\n\nUnlike traditional rasterization pipelines (which must render 4–6 cubemap passes per c"
-    },
-    {
-      "source": "github_bounty",
-      "title": "Document how policy names appear in evaluator JSON, CSV and Markdown",
-      "url": "https://github.com/VirusHacks/parkinson-disease/issues/584",
-      "value": 0,
-      "desc": "## Why this helps\n\nEvaluator output formats carry policy names in different ways. A compact example would help contributors understand the oracle label in Markdown and the separate privileged field in machine-readable reports.\n\n## Starting points\n\n- [`docs/EVALUATOR_CSV_RECIPE.md`](https://github.co"
-    },
-    {
-      "source": "github_bounty",
-      "title": "Show a minimal Python example that reads one saved trajectory step",
-      "url": "https://github.com/VirusHacks/parkinson-disease/issues/581",
-      "value": 0,
-      "desc": "## Why this helps\n\nThe trajectory docs explain plotting, but a tiny standard-library example can help contributors who want to inspect metadata or rewards without installing Matplotlib.\n\n## Starting points\n\n- [`docs/EXTENDING.md`](https://github.com/VirusHacks/parkinson-disease/blob/main/docs/EXTEND"
-    },
-    {
-      "source": "github_bounty",
-      "title": "Reset ANSI rendering state when a Gymnasium episode is reset",
-      "url": "https://github.com/VirusHacks/parkinson-disease/issues/574",
-      "value": 0,
-      "desc": "## Why this helps\n\nAfter a step, render() shows the last action and reward. Reset should clear those values so the new episode starts with the documented “action -” and “reward -” display, even when the previous episode had terminated. The reset implementation clears these fields; pin the behavior s"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Docs] Add READMEs to the four examples that have none",
-      "url": "https://github.com/Soroban-Cookbook/Soroban-Cookbook-/issues/1614",
-      "value": 0,
-      "desc": "## Context\nEvery example is supposed to ship a README that explains what it teaches. These have none:\n- `examples/intermediate/ajo`\n- `examples/tokens/03-pausable-token`\n- `examples/tokens/06-reward-token`\n- `examples/advanced/16-cross-contract-integration-testing`\n\n## What each README should contai"
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-19T14:49:50.272341",
+  "last_run": "2026-12-20T14:59:37.131327",
   "history": []
 }
