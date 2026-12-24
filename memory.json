@@ -2,38 +2,38 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[Bounty] Test whether agents can combine payment inputs - Transaction and wallet",
-      "url": "https://github.com/alwaystrueio/devx-bounties/issues/26",
-      "value": 0,
-      "desc": "### Terms\n\nBy accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties).\n\n### Upstream issue\n\nPending selection of the host repository and proposal.\n\n### Maintainer confirmation\n\n_No response_\n\n### Problem\n\nProposed bounty. Funding an"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Bounty] Test whether agents can adapt a spending rule - Validator tooling evalu",
-      "url": "https://github.com/alwaystrueio/devx-bounties/issues/25",
-      "value": 0,
-      "desc": "### Terms\n\nBy accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties).\n\n### Upstream issue\n\nPending selection of the host repository and proposal.\n\n### Maintainer confirmation\n\n_No response_\n\n### Problem\n\nProposed bounty. Funding an"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Bounty] Report parameter changes at the effective epoch - Protocol Parameter Al",
-      "url": "https://github.com/alwaystrueio/devx-bounties/issues/24",
-      "value": 0,
-      "desc": "### Terms\n\nBy accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties).\n\n### Upstream issue\n\nPending selection of the host repository and proposal.\n\n### Maintainer confirmation\n\n_No response_\n\n### Problem\n\nProposed bounty. Funding an"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Bounty] Detect outdated examples after a release - Docs Drift",
-      "url": "https://github.com/alwaystrueio/devx-bounties/issues/23",
-      "value": 0,
-      "desc": "### Terms\n\nBy accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties).\n\n### Upstream issue\n\nPending selection of the host repository and proposal.\n\n### Maintainer confirmation\n\n_No response_\n\n### Problem\n\nProposed bounty. Funding an"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Bounty] Look up a UTxO by transaction reference - Ogmios",
-      "url": "https://github.com/alwaystrueio/devx-bounties/issues/22",
+      "title": "[Bounty] Recover a multi-query ledger read after disconnection - Ogmios",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/35",
       "value": 0,
       "desc": "### Terms\n\nBy accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties).\n\n### Upstream issue\n\nhttps://github.com/CardanoSolutions/ogmios (upstream issue pending)\n\n### Maintainer confirmation\n\n_No response_\n\n### Problem\n\nProposed bount"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty] Rebuild affected payments when a parent transaction changes - Evolution",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/34",
+      "value": 0,
+      "desc": "### Terms\n\nBy accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties).\n\n### Upstream issue\n\nhttps://github.com/IntersectMBO/evolution-sdk (upstream issue pending)\n\n### Maintainer confirmation\n\n_No response_\n\n### Problem\n\nProposed bo"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty] Run an external blueprint in the Scalus emulator - Scalus",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/33",
+      "value": 0,
+      "desc": "### Terms\n\nBy accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties).\n\n### Upstream issue\n\nhttps://github.com/scalus3/scalus (upstream issue pending)\n\n### Maintainer confirmation\n\n_No response_\n\n### Problem\n\nProposed bounty. Fundin"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty] Compare validator releases against saved spends - OpShin",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/32",
+      "value": 0,
+      "desc": "### Terms\n\nBy accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties).\n\n### Upstream issue\n\nhttps://github.com/OpShin/opshin (upstream issue pending)\n\n### Maintainer confirmation\n\n_No response_\n\n### Problem\n\nProposed bounty. Funding"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty] Preview effective listeners and detect deployment conflicts - Dolos",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/31",
+      "value": 0,
+      "desc": "### Terms\n\nBy accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties).\n\n### Upstream issue\n\nhttps://github.com/txpipe/dolos (upstream issue pending)\n\n### Maintainer confirmation\n\n_No response_\n\n### Problem\n\nProposed bounty. Funding "
     },
     {
       "source": "github_bounty",
@@ -72,38 +72,38 @@
     },
     {
       "source": "github_bounty",
-      "title": "Challenge: write a programme brief for your industry",
-      "url": "https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/issues/9",
+      "title": "Sound effect: \"coin\"",
+      "url": "https://github.com/thedestructorrrr/reelkit-studio/issues/39",
       "value": 0,
-      "desc": "**Open to anyone. No code needed.**\n\n## The challenge\n\nThe programme brief template uses a cafe group as its example. A loyalty programme for a gym, a pharmacy, a salon, an online store or a B2B distributor looks different. Fill in the brief for an industry you know.\n\n## Done when\n\n- [ ] Every secti"
+      "desc": "**Context**: a bright two-note coin sound, for money, sales, a reward or a \"level up\" moment.\n**Files**: `sonido/sfx.mjs` (add one entry to `SFX`).\n**Steps**:\n1. Copy the `aviso` entry (two notes, plain sines) and call it `moneda`: `nombre: 'Moneda'`, `name: 'Coin'`, `autor: '<you>'`, an English `de"
     },
     {
       "source": "github_bounty",
-      "title": "SlateRecEnv calls the horizon a truncation, so agents would value steps that don",
-      "url": "https://github.com/anveshachuri/recarena/issues/60",
+      "title": "[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6972",
       "value": 0,
-      "desc": "`SlateRecEnv` reports the last step of a session as `truncated=True`, never `terminated=True`. in Gymnasium, `truncated` means \"cut off from outside, the episode would have gone on\", and RL libraries usually respond by adding the critic's value of the final observation to the last reward. but here t"
+      "desc": "> **长期置顶任务 · 不设截止日 · 不关闭。** 一次做一个客户端、写一篇文档；随时可以领。\n\n## 现状（为什么缺）\n`docs/data/clients.json` 是 `/install/` 客户端表的唯一数据源，安装器支持 18 个客户端。但 `/integrations/` 里还有 **8 个客户端没有接入页（`docs: null`）**，`docs/integrations/README.md` 还标着一些 “Planned”；已有页面也可能与厂商现行文档漂移。\n\n| client id | 名称 | 现状 |\n|---|---|---|\n| `codex` | Codex"
     },
     {
       "source": "github_bounty",
-      "title": "Python SDK: Session.end doesn't take usage, keep or graded, though end_session d",
-      "url": "https://github.com/A79-ai/ampup-memory/issues/635",
+      "title": "[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6971",
       "value": 0,
-      "desc": "**Difficulty:** good first issue · **Skills:** Python · **No Rust build needed**\n\n### The problem\n\nThe Python SDK has two ways to end a session. `AmpUpMemory.end_session` takes `usage`, `keep` and `graded`, and its docstring says \"`Session.end` is the same for a session you hold\". It isn't: `Session"
+      "desc": "> **长期置顶任务 · 不设截止日 · 不关闭。** 这是一块“随时来、随时领”的公开失败采集板；每被接收一条，库里就多一条能帮到别人的失败课。\n\n## 为什么做这个\nMisakaNet 是一个失败记忆库：agent 踩坑前先检索，命中已收录的真实故障 + 修复。现在库里大量课程来自少数环境/少数人，而**公开 issue 追踪器、changelog、FAQ 里躺着大量“真实报错 → 根因 → 修法”的案例**——它们缺的不是价值，而是有人把它们整理成可检索、可验证的 lesson。\n\n不需要会写产品代码，也不需要你拥有那个环境。**会写爬虫/脚本找候选更好**；手动找也算。\n\n## 适合谁"
     },
     {
       "source": "github_bounty",
-      "title": "Earn trophies for distinct discoveries and completing a collection",
-      "url": "https://github.com/AlejandroMI/brizna/issues/13",
+      "title": "OpenEnv: build the Docker image in CI and validate the running container",
+      "url": "https://github.com/darg-labs/rus/issues/70",
       "value": 0,
-      "desc": "Start with a sketch of the moment someone fills the last silhouette in Spain. Link it to the shared progress rules in #12. Keep the photo and animal at the center.\n\n**First milestones to prototype**\n\n| Trophy | Earn it by |\n| --- | --- |\n| First sighting | Saving the first identified observation |\n|"
+      "desc": "## What's wrong\n\nThe OpenEnv server (#69) ships a two-stage Dockerfile (a Rust stage builds the `rus-gym` wheel with maturin; a `python:3.12-slim` stage installs it and the server), because OpenEnv runs one container per environment. CI never builds it: the `openenv` job tests a pip install on the r"
     },
     {
       "source": "github_bounty",
-      "title": "Prototype a two-player wildlife guessing game",
-      "url": "https://github.com/AlejandroMI/brizna/issues/7",
+      "title": "[core] 为 MemoryBudget 增加并发预留学生测试/压力测试",
+      "url": "https://github.com/chao-a-chao/HGIS/issues/11",
       "value": 0,
-      "desc": "Can two friends play a round on one phone using only already unlocked cards? Sketch a round with three clues per player. Use the existing silhouettes and hints. Keep the species name hidden until the answer and avoid sharing personal photos or precise locations.\n\nA paper sketch or small flow diagram"
+      "desc": "## 背景\n\n`hgis-core::budget::MemoryBudget` 使用原子操作做内存预算与许可（MemoryPermit）管理，现有测试以单线程为主。请补充多线程并发预留/释放测试，验证不会超限、RAII 释放后额度恢复、超限回调触发次数合理。\n\n## 任务内容\n\n- 在 `crates/hgis-core/src/budget.rs` 的 `#[cfg(test)]` 增加测试：\n-   - 多线程（如 8 线程）并发 `try_reserve` 同一预算，成功预留总量永不超过 `limit`，全部 permit drop 后 `used() == 0`；\n-   - 设置 "
     },
     {
       "source": "article",
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-23T16:10:26.949494",
+  "last_run": "2026-12-24T16:01:23.222034",
   "history": []
 }
