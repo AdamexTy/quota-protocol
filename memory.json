@@ -2,38 +2,52 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[radar] SN open bounty 2026-12-25T14:11",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1505",
+      "title": "[Bounty] Keep validation results in sync with the active transaction and network",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/36",
       "value": 0,
-      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1636074\tbitcoin\t1\t11104\t1000\t123\t24.8\t296278\t2099\trecent@bitcoin\tOPEN_BOUNTY,HOT\tChristmas greeting card v4 [100x gift inside]\n```"
+      "desc": "### Terms\n\nBy accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties).\n\n\n### Upstream issue\n\nhttps://github.com/cardananium/cquisitor (upstream issue pending)\n\n### Maintainer confirmation\n\n_No response_\n\n### Problem\n\nProposed bounty"
     },
     {
       "source": "github_bounty",
-      "title": "[radar] SN open bounty 2026-12-25T13:32",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1504",
-      "value": 0,
-      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1636074\tbitcoin\t1\t11104\t1000\t123\t24.2\t296278\t2099\trecent@bitcoin\tOPEN_BOUNTY,HOT\tChristmas greeting card v4 [100x gift inside]\n1636182\tStacker_Sports\t3\t1176\t2100\t18\t21.7\t232181\t4523\trecent@Stacker_Sports|top@Stacker_Sports\tOPEN_BOUNTY,HOT,SELF_POST_OPP\tChristmas Day"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[radar] SN open bounty 2026-12-25T13:32",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1503",
-      "value": 0,
-      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1636074\tbitcoin\t1\t11104\t1000\t123\t24.1\t296278\t2099\trecent@bitcoin\tOPEN_BOUNTY,HOT\tChristmas greeting card v4 [100x gift inside]\n```"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563",
+      "title": "[Bounty] [BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/N",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4582",
       "value": 50,
-      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Bx1-dev/bounty-board/issues/117\n\n### 漏洞描述 / Description\n[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro\n\nBounty: $50\nLanguage: Python\nScore: 82.8\nLink: ht"
+      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Bx1-dev/bounty-board/issues/136\n\n### 漏洞描述 / Description\n[BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a\n\nBounty: $50\nLanguage: TypeScript\nScore: 59.4\nLink: ht"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Ken",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4562",
-      "value": 50,
-      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Bx1-dev/bounty-board/issues/118\n\n### 漏洞描述 / Description\n[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro\n\nBounty: $50\nLanguage: Python\nScore: 25.2\nLink: https://github.com/alfrexo9"
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2910 — [bounty] Python port — ba",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4581",
+      "value": 25,
+      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Bx1-dev/bounty-board/issues/137\n\n### 漏洞描述 / Description\n[BOUNTY $25] bad-antics/lateralus-lang#2910 — [bounty] Python port — batch photo print sizing and crop checks\n\nBounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.co"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — th",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4579",
+      "value": 25,
+      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Bx1-dev/bounty-board/issues/139\n\n### 漏洞描述 / Description\n[BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — thread left on sewing-machine bobbins\n\nBounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/b"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mi",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4580",
+      "value": 25,
+      "desc": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Bx1-dev/bounty-board/issues/138\n\n### 漏洞描述 / Description\n[BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mixed-row pallet loading\n\nBounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lat"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty proposal $100] Python guide: CrewAI agent with code execution in a Dayto",
+      "url": "https://github.com/daytona/guides/issues/143",
+      "value": 100,
+      "desc": "Hi, I'm Sirisha (@isha-achemy03), CS undergrad in Hyderabad, Python/UGC creator. Your guides cover LangChain/LangGraph/Pydantic AI but not CrewAI. I propose a new `python/crewai/` guide: a CrewAI agent whose code-execution tool runs inside a Daytona sandbox (create → run snippet → capture output → t"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty Proposal][UGC/Video] Beginner walkthrough: record, edit & share your fir",
+      "url": "https://github.com/CapSoftware/Cap/issues/6423",
+      "value": 100,
+      "desc": "Hi Cap team, Sirisha (@isha-achemy03), 20, CS undergrad Hyderabad, UGC creator 40+ brands fluent English. Contributing welcomes docs/bounties. Propose 3-5min UGC walkthrough install/record screen+camera/trim/caption Studio/share + written beginner guide docs PR linking video. AI-assisted drafting hu"
     },
     {
       "source": "github_bounty",
@@ -47,7 +61,7 @@
       "title": "Agentic-Human: 81-Branch Isolated PR Package, Honest Feature-by-Feature Review &",
       "url": "https://github.com/Planeshiffhter/agentic-human/issues/84",
       "value": 0,
-      "desc": "# Agentic-Human: 81-Branch Isolated PR Package, Honest Feature-by-Feature Review & Wave 3 Handoff Guide\n\n**Generated:** 2026-12-20 | **Repository:** `https://github.com/Planeshiffhter/agentic-human` | **Mode:** Strictly Local, Zero-Token, Zero-Push\n\n## 1. Live GitHub Repository State (Verified via P"
+      "desc": "# Agentic-Human: 81-Branch Isolated PR Package, Honest Feature-by-Feature Review & Wave 3 Handoff Guide\n\n<!-- r11-handoff-20261225 -->\n## Release handoff · 25 December 2026\n### Completed & Verified (with file/test evidence)\n- [x] Matched the original 80 commits and all 240 distinct paths to the bran"
     },
     {
       "source": "github_bounty",
@@ -58,17 +72,24 @@
     },
     {
       "source": "github_bounty",
-      "title": "Bounty Scout — 2026-11-30",
-      "url": "https://github.com/ariahendrawan-sudo/project-a/issues/33",
-      "value": 10,
-      "desc": "# Bounty Scout — week of 2026-11-30\n\nTarget: at least US$10/week. One merged bounty of US$50 covers ~5 weeks.\n\n| # | Score | Amount | Stars | Comments | Repository | Issue |\n|---|------:|-------:|------:|---------:|------------|-------|\n| – | – | – | – | – | – | No bounty passed the filters this wee"
+      "title": "[Bounty][$0][i18n] 润色并补齐现有 ja / es / zh README（对照 2026-12-26 英文改版：介绍视频 + 原生润色 + ",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/7059",
+      "value": 0,
+      "desc": "> **Payment:** 本项目**不付钱**。`zero-bounty` / `$0` 只有信用回报：merge credit、贡献者图、Hall of Fame。真正的赏金只存在于有人用 Opire 的 `/reward <amount>` 资助的 issue 上。见 `JOIN.md`「Bounties & payment」。\n\n## 背景\n\n2026-12-26 英文 `README.md` 做了一次结构改版（干净地重排 + 瘦身）：\n\n- **#7046**：前五分钟（可直接跑的 `curl`）上移到 «What is» 之前；「双包陷阱」表移入 `docs/quickstart"
     },
     {
       "source": "github_bounty",
-      "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
-      "url": "https://github.com/agenticgigs/skills/issues/12",
-      "value": 25,
-      "desc": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026.\n\nI saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty.\n\n1. Vue Integration, advertised at $40: https://github."
+      "title": "The quest turn-in tests repeat the same setup",
+      "url": "https://github.com/LyraCoreProject/LyraCore/issues/2164",
+      "value": 0,
+      "desc": "One part of #2082. No open pull request and no other part touches these files, so you can start now.\n\n**Expected.** Setup that several tests need stands in one place.\n\n**Actual** (at `349b7e325`). 4 findings in 1 files, about 121 lines that can go. Line numbers are for that commit; `git show 349b7e3"
+    },
+    {
+      "source": "github_bounty",
+      "title": "Review one module: does the theorem say what its description says?",
+      "url": "https://github.com/jdhart81/ecolib/issues/5",
+      "value": 0,
+      "desc": "Lean checks each proof against its statement. It cannot check that the statement matches the plain-language description, and that is where readers help most.\n\nPick one module you find interesting and look for a hypothesis that is hidden, impossible to meet, or carries the whole conclusion.\n\n**Report"
     },
     {
       "source": "github_bounty",
@@ -85,27 +106,6 @@
       "desc": "<!-- hireable-audit:H-095 -->\nNon-code and ordinary answers receive invented engineering praise or get falsely treated as 'I don't know' while off-topic replies are rewarded. Expected behavior: Intent matching uses word boundaries/semantic checks rather than raw substrings, never praises off-topic a"
     },
     {
-      "source": "github_bounty",
-      "title": "Sound effect: \"coin\"",
-      "url": "https://github.com/thedestructorrrr/reelkit-studio/issues/39",
-      "value": 0,
-      "desc": "**Context**: a bright two-note coin sound, for money, sales, a reward or a \"level up\" moment.\n**Files**: `sonido/sfx.mjs` (add one entry to `SFX`).\n**Steps**:\n1. Copy the `aviso` entry (two notes, plain sines) and call it `moneda`: `nombre: 'Moneda'`, `name: 'Coin'`, `autor: '<you>'`, an English `de"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6972",
-      "value": 0,
-      "desc": "> **长期置顶任务 · 不设截止日 · 不关闭。** 一次做一个客户端、写一篇文档；随时可以领。（更新于 2026-12-25）\n\n## 现状（为什么缺）\n`docs/data/clients.json` 是 `/install/` 客户端表的唯一数据源，安装器支持 18 个客户端。**13 个已有接入页**；`docs/integrations/` 里还剩 **4 个客户端无接入页**，另有 1 个已有页但尚未挂链。\n\n**2026-12-25 新合并**（#7000 / #7002）：`codex`（Codex CLI）、`hermes`（Hermes）、`openclaw`（OpenC"
-    },
-    {
-      "source": "github_bounty",
-      "title": "[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6971",
-      "value": 0,
-      "desc": "> **长期置顶任务 · 不设截止日 · 不关闭。** 这是一块“随时来、随时领”的公开失败采集板；每被接收一条，库里就多一条能帮到别人的失败课。（更新于 2026-12-25）\n\n## 为什么做这个\nMisakaNet 是一个失败记忆库：agent 踩坑前先检索，命中已收录的真实故障 + 修复。现在库里有 **1,360 篇**课程、覆盖 50 个领域（devops 215 / mcp 213 / windows 164 / fanuc 111 / dsh 101 …），但很多环境与工具还缺一手记录，而**公开 issue 追踪器、changelog、FAQ 里躺着大量“真实报错 → 根因 "
-    },
-    {
       "source": "article",
       "title": "Come ho automatizzato i deploy con Python",
       "value": 0,
@@ -120,6 +120,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-25T16:09:34.171042",
+  "last_run": "2026-12-26T15:26:27.359514",
   "history": []
 }
