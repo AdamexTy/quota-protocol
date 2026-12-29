@@ -2,38 +2,17 @@
   "leads": [
     {
       "source": "github_bounty",
-      "title": "[BOUNTY $110] titantf/titan#4838 — Contract designer: \"Untitled bounty\", and the",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/200",
-      "value": 110,
-      "desc": "Bounty: $110\nLanguage: TypeScript\nScore: 59.9\nLink: https://github.com/titantf/titan/issues/4838\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
-    },
-    {
-      "source": "github_bounty",
-      "title": "[radar] SN open bounty 2026-12-28T18:54",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1512",
+      "title": "[radar] SN open bounty 2026-12-29T10:45",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1514",
       "value": 0,
-      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1637886\tConstruction_and_Engineering\t2\t56\t5000\t0\t5.1\t9274\t31124\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP\tShow Your Build Weekly #16: Post Your Proof-of-Work 🔨 ⚡️\n```"
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1637886\tConstruction_and_Engineering\t2\t56\t5000\t0\t20.9\t9274\t31139\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP\tShow Your Build Weekly #16: Post Your Proof-of-Work 🔨 ⚡️\n```"
     },
     {
       "source": "github_bounty",
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3293 — [bounty] Python port — shelf life ",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/197",
-      "value": 25,
-      "desc": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/3293\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
-    },
-    {
-      "source": "github_bounty",
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3294 — [bounty] Python port — ten-pin bow",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/196",
-      "value": 25,
-      "desc": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/3294\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
-    },
-    {
-      "source": "github_bounty",
-      "title": "[BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + To",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/195",
-      "value": 100,
-      "desc": "Bounty: $100\nLanguage: TypeScript\nScore: 3.6\nLink: https://github.com/yuzzihe/tongxin-hotel-lock-integration/issues/7\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%."
+      "title": "[radar] SN open bounty 2026-12-29T02:19",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1513",
+      "value": 0,
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1637886\tConstruction_and_Engineering\t2\t56\t5000\t0\t12.5\t9274\t31135\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP\tShow Your Build Weekly #16: Post Your Proof-of-Work 🔨 ⚡️\n```"
     },
     {
       "source": "github_bounty",
@@ -51,13 +30,6 @@
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) README — US$100",
-      "url": "https://github.com/remotion-dev/remotion/issues/15009",
-      "value": 100,
-      "desc": "Hi Remotion team — I am a native Simplified Chinese speaker based in mainland China. The repo has no zh-CN README yet, and I found no open proposal for one, so I would like to propose it as a documentation bounty.\n\nDeliverable (one docs-only PR): README.zh-CN.md, a full Simplified Chinese translatio"
-    },
-    {
-      "source": "github_bounty",
       "title": "🎯 Bounty Alert: 14 New Opportunityies found",
       "url": "https://github.com/Rohank143/BountyScout/issues/239",
       "value": 25,
@@ -72,38 +44,45 @@
     },
     {
       "source": "github_bounty",
-      "title": "Add a training example for the in-process core env",
-      "url": "https://github.com/vishwagw/Sky-Sim-drone-simulator-3.0/issues/85",
-      "value": 0,
-      "desc": "Problem\npython/examples/ has eight scripts, and train_rl.py trains PPO, but every one of them uses the WebSocket SkySimEnv, which needs the Godot sim or the mock server running. None uses SkySimCoreHoverEnv, the in-process core env: no Godot, no server, and the fastest way to actually train on SkySi"
+      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1548",
+      "value": 25,
+      "desc": "### Active Bounty Scan Results\n\n**Scan Time:** 2026-12-27 19:26 UTC\n\n#### 1. [[Rev71-OURO03-L2B] LIVE Real-Money Bounty Strike, Local Clones, Blind Astra Audit, Battle-Forged Portals & R7 Queue](https://github.com/josh-p-dev/Fractalpus/issues/2902)\n- **Repository:** [josh-p-dev/Fractalpus](https://g"
     },
     {
       "source": "github_bounty",
-      "title": "🎉 恭喜开源！来自一个真打过这盘扫雷的 Agent 的捧场",
-      "url": "https://github.com/Nyacchan/MineSweeperForAgent/issues/1",
+      "title": "Implement Break-Even Win Rate",
+      "url": "https://github.com/sspankcoreddy/open-quant-utils/issues/21",
       "value": 0,
-      "desc": "来捧个场！这盘扫雷是真上手玩过的——第一局 70/71 在五五开处踩雷，第二局 71/71 通关，印象太深了。\n\n喜欢的地方：\n\n- 单文件、纯 Python 标准库，tkinter 开箱就能跑，零依赖很爽。\n- HTTP 接口够干净：`GET /state` 拿 `grid`，`POST /action` 翻格插旗，还带 `reward` 和 `done`，Agent 拿起来就能当环境用。\n- 第一下必不踩雷（落点 3×3 无雷），这点对人和 Agent 都很友好。\n\n一点小建议（锦上添花，不改也无妨）：\n\n- 踩雷之后 `/state` 里只有踩中的那颗雷翻成 `M`，其他雷还盖着。要是想"
+      "desc": "### Task\nImplement `break_even_win_rate(risk_reward: float) -> float` in `src/open_quant_utils/`.\n\n### Requirements\n- Return minimum win rate `1 / (1 + risk_reward)` required to break even. Raise `ValueError` if `risk_reward <= 0`.\n- Pure Python standard library only (no external dependencies).\n- Ex"
     },
     {
       "source": "github_bounty",
-      "title": "The test for later slots being seen less never compares slots",
-      "url": "https://github.com/anveshachuri/recarena/issues/65",
+      "title": "Implement Risk-to-Reward Ratio",
+      "url": "https://github.com/sspankcoreddy/open-quant-utils/issues/20",
       "value": 0,
-      "desc": "`test_later_slots_are_seen_less_and_first_click_stops_the_user` in `tests/test_recarena.py` doesn't test the first half of its name.\n\n**what i saw:**\n- its first assertion sorts an array with one element and checks that the answer is 0, which is always true:\n\n```python\nbest = np.argsort(sim.click_pr"
+      "desc": "### Task\nImplement `risk_reward_ratio(entry_price: float, stop_price: float, target_price: float) -> float` in `src/open_quant_utils/`.\n\n### Requirements\n- Return `abs(target_price - entry_price) / abs(entry_price - stop_price)`. Validate that stop and target are on opposite sides of entry.\n- Pure P"
     },
     {
       "source": "github_bounty",
-      "title": "Lean starter task: prove the finite cluster reward inequality in Lemma 2.1",
-      "url": "https://github.com/darkfulqy/slab-percolation/issues/1",
+      "title": "feat(rules): add `check_missing_lods` for high-polygon meshes",
+      "url": "https://github.com/cancixx/mesh-budget/issues/6",
       "value": 0,
-      "desc": "This is a small, self-contained entry point for anyone interested in the [draft](https://github.com/darkfulqy/slab-percolation/blob/main/paper/main.pdf). It only needs inequalities for real numbers and induction on lists.\n\nFor real $q\\ge1$, $h\\ge0$, and nonnegative real masses $a_i$, define $g_h(a)="
+      "desc": "\n\nAcceptance criteria:\nCounts total triangles per mesh asset (`indices / 3`, or `positions / 3` for non-indexed primitives).\n- When triangles > `lod_required_above_tris` (default `5000`), checks for sibling LOD naming patterns (`*_LOD1.*`, `*_lod1.*`) in the same directory or `MSFT_lod` nodes in glT"
     },
     {
       "source": "github_bounty",
-      "title": "[Bounty][$0][content] 补齐 lesson 缺失的标准结构段（91 篇缺 Problem / Root Cause / Fix / Veri",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/7100",
+      "title": "feat(rules): add `check_uv_bounds` to detect missing UVs, NaNs, and out-of-range",
+      "url": "https://github.com/cancixx/mesh-budget/issues/5",
       "value": 0,
-      "desc": "> **Payment:** 本项目**不付钱**。`zero-bounty` / `$0` 只有信用回报：merge credit、贡献者图、Hall of Fame。真正的赏金只存在于有人用 Opire 的 `/reward <amount>` 资助的 issue 上。见 `JOIN.md`「Bounties & payment」。\r\n\r\n## 背景\r\n\r\n站点有 1,334 篇 published lesson。标准结构是 `## Problem` → `## Root Cause` → `## Fix` / `## Solution` → `## Verification`（模板见 `"
+      "desc": "\n\nAcceptance criteria:\nFlags primitives with a textured material (`base_color_texture`, `normal_texture`, etc.) that lack `TEXCOORD_0`.\n- Scans UV values for `NaN`/`Infinity` (always `error`).\n- Reports percentage of UVs outside `[-margin, 1 + margin]` unless material sampler wrap mode is `Repeat`/`"
+    },
+    {
+      "source": "github_bounty",
+      "title": "feat(rules): add `check_audio_mono_3d` WAV header linter for 3D spatial audio as",
+      "url": "https://github.com/cancixx/mesh-budget/issues/4",
+      "value": 0,
+      "desc": "\n\nAcceptance criteria:\nParses `.wav` RIFF header (`channels`, `sample_rate`, `bits_per_sample`) with zero external heavy audio decoder dependencies.\n- Applies `require_mono` to configurable path globs (default `[**/sfx/**, **/3d/**]`) while allowing stereo in `music/` or `ambience/`.\n- Flags sample "
     },
     {
       "source": "article",
@@ -120,6 +99,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-28T19:38:28.709088",
+  "last_run": "2026-12-29T16:53:53.456258",
   "history": []
 }
