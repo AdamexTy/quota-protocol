@@ -2,6 +2,13 @@
   "leads": [
     {
       "source": "github_bounty",
+      "title": "[radar] SN open bounty 2026-12-31T14:19",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1515",
+      "value": 0,
+      "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1639587\tStacker_Stocks\t2\t130\t250000\t8\t3.3\t9274\t31237\trecent@Stacker_Stocks|top@Stacker_Stocks\tOPEN_BOUNTY,SIGNAL\tDaily Stock Discussion: Guess 2027’s Best Performing Stock\n```"
+    },
+    {
+      "source": "github_bounty",
       "title": "[Bounty $0] List GameCube .dol homebrew in the library",
       "url": "https://github.com/zen8labs/Credenza/issues/4",
       "value": 0,
@@ -20,6 +27,20 @@
       "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1513",
       "value": 0,
       "desc": "New SN OPEN_BOUNTY detected:\n\n```\n1637886\tConstruction_and_Engineering\t2\t56\t5000\t0\t12.5\t9274\t31135\ttop@Construction_and_Engineering\tOPEN_BOUNTY,LOW_COMP\tShow Your Build Weekly #16: Post Your Proof-of-Work 🔨 ⚡️\n```"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty Proposal][Docs] Indonesian (id) README (README.id.md) — US$75",
+      "url": "https://github.com/calcom/cal.diy/issues/30845",
+      "value": 75,
+      "desc": "Hi cal.diy maintainers — proposing a documentation bounty, proposal-first.\n\nThe README is currently English-only, while the product already ships an Indonesian locale. I checked first: an open proposal covers an Indonesian CONTRIBUTING guide (#30840), but I found no Indonesian README proposal, so th"
+    },
+    {
+      "source": "github_bounty",
+      "title": "[Bounty Proposal][Docs] Indonesian (id) CONTRIBUTING guide (CONTRIBUTING.id.md) ",
+      "url": "https://github.com/CapSoftware/Cap/issues/6688",
+      "value": 75,
+      "desc": "Hi Cap team — proposing a documentation bounty, proposal-first.\n\nYour README says docs fixes and bounties are welcome and points to open bounties on Algora. `CONTRIBUTING.md` is currently English-only. I checked first: open Indonesian proposals cover the root README (#6589) and the CLI README (#6662"
     },
     {
       "source": "github_bounty",
@@ -44,52 +65,38 @@
     },
     {
       "source": "github_bounty",
-      "title": "🎯 Bounty Alert: 15 New Opportunityies found",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1898",
-      "value": 25,
-      "desc": "### Active Bounty Scan Results\n\n**Scan Time:** 2026-12-27 19:28 UTC\n\n#### 1. [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3154 — [bounty] qgram tutorial — when a p](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4611)\n- **Repository:** [zhangjiayang6835-cyber/bounty-plaza](https:/"
-    },
-    {
-      "source": "github_bounty",
-      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1548",
-      "value": 25,
-      "desc": "### Active Bounty Scan Results\n\n**Scan Time:** 2026-12-27 19:26 UTC\n\n#### 1. [[Rev71-OURO03-L2B] LIVE Real-Money Bounty Strike, Local Clones, Blind Astra Audit, Battle-Forged Portals & R7 Queue](https://github.com/josh-p-dev/Fractalpus/issues/2902)\n- **Repository:** [josh-p-dev/Fractalpus](https://g"
-    },
-    {
-      "source": "github_bounty",
-      "title": "NeMo Gym `task_data.py` and READMEs leave out `labels`, `expected_label` and `ci",
-      "url": "https://github.com/esploro-group/regllm/issues/355",
+      "title": "Taking steps out of a project leaves players stuck in it",
+      "url": "https://github.com/NobodyByName/ARES-Server/issues/920",
       "value": 0,
-      "desc": "## What's wrong\n\nThe NeMo Gym rows that `integrations/nemo-gym/install.py` writes can carry three more fields than the documented schema: `labels` and `expected_label` (labelled compliance checks, #191) and `citation_jurisdictions` (cross-jurisdiction records, #213). The resources server reads all t"
+      "desc": "### What happens now\n\nAn operator can change projects in `content/projects.json`. When they take out the last steps of one, players who had already done all the others are stuck: the project never counts as done, and they don't get its reward. The console command `project <account> complete` fails f"
     },
     {
       "source": "github_bounty",
-      "title": "Say how to report a security problem",
-      "url": "https://github.com/paytrail-income/paytrail-contracts/issues/24",
-      "value": 0,
-      "desc": "## Why this matters\n\nSomeone who finds a flaw in a contract that moves money needs a private way to tell us. Without one, they may open a public issue, and others could use the flaw before it is fixed.\n\n## What to build\n\n- Add a `SECURITY.md` that says how to report privately, what to include and wh"
+      "title": "read the bond amount from a release (extension)",
+      "url": "https://github.com/mrinaalr/CaseLinker/issues/341",
+      "value": 50000,
+      "desc": "## Summary\n\nReleases about an arrest often give the bond: \"his bond was set at $50,000\". No field stores it, so nobody can compare bond between states, years or charges.\n\n## Evidence\n\nVerified. 1,673 of 18,354 releases state one. In 20 read at random, all 20 were a bond for the accused. See `idaho_i"
     },
     {
       "source": "github_bounty",
-      "title": "[Zero-Bounty] 试用 Pi 失败记忆扩展并提交 bug 报告（验收细则在正文）",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/7377",
+      "title": "Add GitHub Actions CI (lint + python syntax check)",
+      "url": "https://github.com/Aaryandaksh007/aegis-eval/issues/3",
       "value": 0,
-      "desc": "## 目标\n\n邀请贡献者在自己的 Pi 环境里试用新的原生扩展 `@misaka-net/pi-misakanet`（源码在 `packages/pi-misakanet/`，PR #7361），把真机上的 bug、误注入、没注入、脱敏漏网、性能问题报回来。**零赏金**：没有现金奖励，只记贡献与合并署名。\n\n## 怎么试\n\n扩展还没发布到 npm（\"发布前先本机实测达到 npx 渠道水平\"是当前闸门）。先在仓库里本地加载：\n\n```bash\npi -e ./packages/pi-misakanet\n```\n\n（发布后目标用法是 `pi install npm:@misaka-net/pi-"
+      "desc": "There is no CI. Add .github/workflows/ci.yml running on push/PR: npm ci + npm run lint, and python -m compileall api llm_runner.py process_reward.py. Acceptance: workflow runs green on a test PR."
     },
     {
       "source": "github_bounty",
-      "title": "DPO — Verify KL direction and reward averaging on a tiny policy",
-      "url": "https://github.com/ame-ml-ai/claude-ml-skills/issues/19",
+      "title": "Add unit tests for process_reward axis scoring",
+      "url": "https://github.com/Aaryandaksh007/aegis-eval/issues/1",
       "value": 0,
-      "desc": "The frontier plot depends on the argument order in `kl` and on averaging rewards equally across prompts.\n\nStart with [examples/dpo/main.py](https://github.com/ame-ml-ai/claude-ml-skills/blob/main/examples/dpo/main.py).\n\n**Acceptance criteria**\n\nUse policy rows [0.75, 0.25] and [0.5, 0.5] with a unif"
+      "desc": "process_reward.py scores each trajectory step on six axes but has no tests. Add tests/ with pytest cases covering: a clean step scores high on grounding, a step that ignores tool output scores low, and scores stay within [0, 1]. Acceptance: pytest passes locally; no behaviour change to process_rewar"
     },
     {
       "source": "github_bounty",
-      "title": "DPO — Reject nonpositive beta in the optimal policy",
-      "url": "https://github.com/ame-ml-ai/claude-ml-skills/issues/16",
+      "title": "miner-test: refuse a wrong block count",
+      "url": "https://github.com/jj-chain/jj-core/issues/383",
       "value": 0,
-      "desc": "Dividing rewards by zero yields invalid probabilities. Negative beta reverses the reward ordering for equal reference probabilities.\n\nStart with [examples/dpo/main.py](https://github.com/ame-ml-ai/claude-ml-skills/blob/main/examples/dpo/main.py).\n\n**Acceptance criteria**\n\nCheck the domain in `optima"
+      "desc": "_Checked against `main` at 5870e52._\n\n**The task in one sentence**\n\n`miner-test` refuses a block count that is no whole number, and more than three arguments, with one usage line and exit code 2, before it connects to anything.\n\nWhy: the test miner takes an address, a number of blocks and a login na"
     },
     {
       "source": "article",
@@ -106,6 +113,6 @@
       "desc": "Lista tool"
     }
   ],
-  "last_run": "2026-12-30T18:17:22.701785",
+  "last_run": "2026-12-31T16:55:08.276186",
   "history": []
 }
